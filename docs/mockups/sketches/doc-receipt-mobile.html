@@ -1,0 +1,83 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<title>Быстрое поступление — эскиз</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;family=JetBrains+Mono:wght@400;500&amp;display=swap" rel="stylesheet">
+<style>
+body{margin:0;font-family:Inter,system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;color:#1f1f1f}
+a{color:#0958d9;text-decoration:none}a:hover{color:#003eb3}
+.mono{font-family:"JetBrains Mono",ui-monospace,Menlo,monospace}
+.lbl{display:block;font-size:13px;color:#595959;margin-bottom:6px}
+.field{width:100%;min-height:48px;box-sizing:border-box;padding:8px 12px;border:1px solid #d9d9d9;border-radius:10px;font:inherit;font-size:15px;background:#fff;color:#1f1f1f;display:flex;align-items:center;justify-content:space-between;text-align:left}
+.step{width:44px;height:44px;border:1px solid #d9d9d9;border-radius:10px;background:#fff;font:inherit;font-size:20px;color:#1f1f1f;cursor:pointer;display:flex;align-items:center;justify-content:center}
+</style>
+
+</head>
+<body>
+<div style="width: 390px; height: 844px; box-sizing: border-box; background: #f5f5f5; display: flex; flex-direction: column; font-size: 15px; line-height: 1.45">
+  <header style="display: flex; align-items: center; gap: 8px; padding: 10px 12px; background: #ffffff; border-bottom: 1px solid #f0f0f0">
+    <a href="doc-receipt-list.html" aria-label="Назад" style="width: 44px; height: 44px; display: flex; align-items: center; justify-content: center; color: #1f1f1f">
+      <svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M15 18l-6-6 6-6"></path></svg>
+    </a>
+    <div style="flex: 1; display: flex; flex-direction: column; line-height: 1.25">
+      <span style="font-weight: 600; font-size: 17px">Поступление товаров</span>
+      <span style="font-size: 12px; color: #595959">черновик</span>
+    </div>
+    <span style="padding: 2px 8px; border-radius: 4px; background: #e6f4ff; color: #0958d9; font-weight: 600; font-size: 13px">IV</span>
+  </header>
+  <div style="flex: 1; overflow: auto; padding: 12px 16px; display: flex; flex-direction: column; gap: 12px">
+    <div><span class="lbl">Поставщик</span><button type="button" class="field">ТОО Demo Kids Supply <span aria-hidden="true" style="color: #595959">›</span></button></div>
+    <div><span class="lbl">Склад</span><button type="button" class="field">Основной · PP1 <span aria-hidden="true" style="color: #595959">›</span></button></div>
+    <label style="display: block"><span class="lbl">Добавить товар</span>
+      <span class="field" style="gap: 10px; justify-content: flex-start">
+        <svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#595959" stroke-width="2" stroke-linecap="round"><path d="M4 6v12M8 6v12M11 6v12M15 6v12M18 6v12M21 6v12"></path></svg>
+        <input placeholder="Штрихкод или SKU" aria-label="Штрихкод или SKU" style="border: 0; outline: none; font: inherit; flex: 1; min-width: 0">
+      </span>
+    </label>
+    
+      <div style="display: flex; align-items: center; gap: 10px; padding: 10px 12px; background: #ffffff; border-radius: 12px; border: 1px solid #f0f0f0">
+        <div style="flex: 1; min-width: 0; display: flex; flex-direction: column; line-height: 1.3">
+          <span class="mono" style="font-size: 13px; font-weight: 500">SH1023-BK-27</span>
+          <span style="font-size: 13px; color: #595959; white-space: nowrap; overflow: hidden; text-overflow: ellipsis">Кеды детские Classic · чёрный · 27</span>
+          <span style="font-size: 13px">9 500 ₸ · <b style="font-weight: 600">57 000 ₸</b></span>
+        </div>
+        <button type="button" class="step" aria-label="Уменьшить SH1023-BK-27">−</button>
+        <span style="min-width: 28px; text-align: center; font-size: 18px; font-weight: 600; font-variant-numeric: tabular-nums">6</span>
+        <button type="button" class="step" aria-label="Увеличить SH1023-BK-27">+</button>
+      </div>
+    
+      <div style="display: flex; align-items: center; gap: 10px; padding: 10px 12px; background: #ffffff; border-radius: 12px; border: 1px solid #f0f0f0">
+        <div style="flex: 1; min-width: 0; display: flex; flex-direction: column; line-height: 1.3">
+          <span class="mono" style="font-size: 13px; font-weight: 500">SH1023-BK-28</span>
+          <span style="font-size: 13px; color: #595959; white-space: nowrap; overflow: hidden; text-overflow: ellipsis">Кеды детские Classic · чёрный · 28</span>
+          <span style="font-size: 13px">9 500 ₸ · <b style="font-weight: 600">76 000 ₸</b></span>
+        </div>
+        <button type="button" class="step" aria-label="Уменьшить SH1023-BK-28">−</button>
+        <span style="min-width: 28px; text-align: center; font-size: 18px; font-weight: 600; font-variant-numeric: tabular-nums">8</span>
+        <button type="button" class="step" aria-label="Увеличить SH1023-BK-28">+</button>
+      </div>
+    
+      <div style="display: flex; align-items: center; gap: 10px; padding: 10px 12px; background: #ffffff; border-radius: 12px; border: 1px solid #f0f0f0">
+        <div style="flex: 1; min-width: 0; display: flex; flex-direction: column; line-height: 1.3">
+          <span class="mono" style="font-size: 13px; font-weight: 500">SH1031-BK-29</span>
+          <span style="font-size: 13px; color: #595959; white-space: nowrap; overflow: hidden; text-overflow: ellipsis">Кеды детские высокие · чёрный · 29</span>
+          <span style="font-size: 13px">11 000 ₸ · <b style="font-weight: 600">44 000 ₸</b></span>
+        </div>
+        <button type="button" class="step" aria-label="Уменьшить SH1031-BK-29">−</button>
+        <span style="min-width: 28px; text-align: center; font-size: 18px; font-weight: 600; font-variant-numeric: tabular-nums">4</span>
+        <button type="button" class="step" aria-label="Увеличить SH1031-BK-29">+</button>
+      </div>
+    
+  </div>
+  <div style="padding: 12px 16px 20px; background: #ffffff; border-top: 1px solid #f0f0f0; display: flex; flex-direction: column; gap: 10px">
+    <div style="display: flex; justify-content: space-between; font-size: 14px"><span style="color: #595959">3 позиции · 18 шт</span><b style="font-weight: 600; font-variant-numeric: tabular-nums">177 000 ₸</b></div>
+    <div style="display: grid; grid-template-columns: 1fr 1.4fr; gap: 10px">
+      <a href="doc-receipt.html" style="min-height: 48px; display: flex; align-items: center; justify-content: center; border: 1px solid #d9d9d9; border-radius: 10px; background: #ffffff; font-weight: 500; color: #1f1f1f">Записать</a>
+      <button type="button" style="min-height: 48px; border: 0; border-radius: 10px; background: #0958d9; font: inherit; font-weight: 600; color: #ffffff">Провести</button>
+    </div>
+  </div>
+</div>
+</body>
+</html>

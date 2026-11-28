@@ -1,0 +1,128 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<title>Импорт каталога Kaspi: сопоставление — макет</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&amp;family=JetBrains+Mono:wght@400;500&amp;display=swap" rel="stylesheet">
+<style>
+body{margin:0;background:#f5f5f5}
+a{color:#0958d9;text-decoration:none}a:hover{color:#003eb3;text-decoration:underline}
+.help{font-size:12px;color:#595959;line-height:1.5}
+.inp{box-sizing:border-box;height:32px;border:1px solid #d9d9d9;border-radius:6px;padding:0 8px;font:inherit;font-size:13px;color:#1f1f1f;background:#fff}
+.mono{font-family:'JetBrains Mono',ui-monospace,monospace}
+.tag{display:inline-flex;align-items:center;height:22px;padding:0 8px;border-radius:4px;font-size:12px;font-weight:500;border:1px solid;white-space:nowrap}
+.t-new{color:#a8071a;background:#fff1f0;border-color:#ffa39e}
+.t-ok{color:#237804;background:#f6ffed;border-color:#b7eb8f}
+.t-alias{color:#0958d9;background:#e6f4ff;border-color:#91caff}
+.t-warn{color:#ad4e00;background:#fff7e6;border-color:#ffd591}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:36px;padding:0 15px;border-radius:6px;font:inherit;font-size:14px;cursor:pointer;border:1px solid #d9d9d9;background:#fff;color:#1f1f1f}
+.btn-primary{background:#1677ff;border-color:#1677ff;color:#fff}
+.card{background:#fff;border:1px solid #f0f0f0;border-radius:8px}
+.stat{display:flex;flex-direction:column;gap:2px;padding:12px 16px;background:#fff;border:1px solid #f0f0f0;border-radius:8px;flex:1 1 150px}
+.stat b{font-size:20px;font-weight:600}
+th{text-align:left;font-weight:500;font-size:12px;color:#595959;padding:10px 12px;background:#fafafa;border-bottom:1px solid #f0f0f0;white-space:nowrap}
+td{padding:12px;border-bottom:1px solid #f0f0f0;font-size:13px;vertical-align:top}
+.opt{display:flex;gap:6px;align-items:flex-start;font-size:12px;line-height:1.4}
+</style>
+</head>
+<body>
+<div style="font-family: Inter, system-ui, sans-serif; color: #1f1f1f; min-height: 100%; font-size: 14px">
+  <header style="display: flex; flex-wrap: wrap; align-items: center; gap: 12px 24px; padding: 12px 24px; background: #fff; border-bottom: 1px solid #f0f0f0">
+    <strong style="font-size: 16px">kaspishop</strong>
+    <nav aria-label="Путь" style="display: flex; gap: 8px; color: #595959; font-size: 13px; flex: 1 1 320px">
+      <a href="#">Загрузки</a><span aria-hidden="true">/</span><a href="#">Импорт каталога Kaspi</a><span aria-hidden="true">/</span><span style="color: #1f1f1f">28.11.2026, 14:05</span>
+    </nav>
+    <label style="display: flex; align-items: center; gap: 8px; font-size: 13px; color: #595959">Организация
+      <select class="inp" style="width: 200px"><option>ИП «Магазин 1»</option></select>
+    </label>
+  </header>
+
+  <main style="max-width: 1200px; margin: 0 auto; padding: 24px; display: flex; flex-direction: column; gap: 16px">
+    <div>
+      <h1 style="margin: 0 0 4px; font-size: 22px; font-weight: 600">Импорт каталога Kaspi</h1>
+      <p class="help" style="margin: 0; font-size: 13px">Файл «Управление товарами → Прайс-лист → Скачать в Excel» · <span class="mono">catalog_28-11.xlsx</span> · 42 строки</p>
+    </div>
+
+    <div style="display: flex; flex-wrap: wrap; gap: 12px">
+      <div class="stat"><span class="help">Найдено по SKU</span><b>38</b></div>
+      <div class="stat"><span class="help">Найдено по старому артикулу</span><b>1</b></div>
+      <div class="stat" style="border-color: #ffa39e"><span class="help">Нет в системе</span><b style="color: #a8071a">3</b></div>
+      <div class="stat"><span class="help">Цена или остаток расходятся</span><b>2</b></div>
+    </div>
+
+    <div role="alert" style="padding: 12px 16px; background: #fff1f0; border: 1px solid #ffa39e; border-radius: 8px; font-size: 13px; line-height: 1.5">
+      <strong style="color: #820014">3 товара есть в кабинете, но не в системе.</strong>
+      <span style="color: #5c0011">Прайс-лист — полный снимок ассортимента: при следующем чтении (до 60 минут) Kaspi снимет их с продажи. Сопоставьте их сейчас.</span>
+    </div>
+
+    <div class="card" style="overflow-x: auto">
+      <table style="width: 100%; border-collapse: collapse; min-width: 1040px">
+        <thead>
+          <tr><th>SKU в кабинете</th><th>Название · бренд</th><th>Цена · PP1</th><th>Результат</th><th>Вариант в системе</th><th>SKU оффера</th></tr>
+        </thead>
+        <tbody>
+          <tr style="background: #fffbfb">
+            <td class="mono">106188867_856951571<div class="help">автоартикул Kaspi</div></td>
+            <td>Ручка шариковая WENAO синяя<div class="help">WENAO</div></td>
+            <td>10 ₸ · 40</td>
+            <td><span class="tag t-new">Нет в системе</span></td>
+            <td>
+              <select class="inp" aria-label="Вариант для 106188867_856951571" style="width: 230px"><option>PEN555A-BL · Ручка синяя (похоже по названию)</option><option>Создать модель и вариант</option><option>Пропустить</option></select>
+              <div class="help" style="margin-top: 6px">Код карточки: <span class="mono">106188867</span> (из автоартикула)</div>
+            </td>
+            <td style="min-width: 260px">
+              <label class="opt"><input type="radio" name="r1" checked> Сменю в кабинете на <span class="mono">PEN555A-BL</span>, автоартикул — в алиасы</label>
+              <label class="opt" style="margin-top: 6px"><input type="radio" name="r1"> Оставить автоартикул как SKU</label>
+            </td>
+          </tr>
+          <tr style="background: #fffbfb">
+            <td class="mono">1710-pink</td>
+            <td>Cipo Ботинки розовый 1710-pink<div class="help">Cipo</div></td>
+            <td>— · 3</td>
+            <td><span class="tag t-new">Нет в системе</span></td>
+            <td>
+              <select class="inp" aria-label="Вариант для 1710-pink" style="width: 230px"><option>Создать модель и вариант</option><option>Выбрать вариант…</option><option>Пропустить</option></select>
+              <div class="help" style="margin-top: 6px">Модель 1710, цвет pink — из SKU</div>
+            </td>
+            <td><span class="mono">1710-pink</span><div class="help">как в кабинете</div></td>
+          </tr>
+          <tr style="background: #fffbfb">
+            <td class="mono">106200311_902117</td>
+            <td>Тетрадь 48 листов клетка<div class="help">Без бренда</div></td>
+            <td>350 ₸ · 0</td>
+            <td><span class="tag t-new">Нет в системе</span></td>
+            <td><select class="inp" aria-label="Вариант для 106200311_902117" style="width: 230px"><option>Выбрать вариант…</option><option>Создать модель и вариант</option><option>Пропустить — снять с продажи</option></select></td>
+            <td><span class="help">после выбора варианта</span></td>
+          </tr>
+          <tr>
+            <td class="mono">SH1023-BK-27</td>
+            <td>Cipo Кроссовки беговые чёрный 27<div class="help">Cipo</div></td>
+            <td>24 990 ₸ · 12</td>
+            <td><span class="tag t-ok">Найден по SKU</span><div style="margin-top: 6px"><span class="tag t-warn">Цена: в системе 23 990 ₸</span></div></td>
+            <td>SH1023 · чёрный, 27</td>
+            <td class="mono">SH1023-BK-27</td>
+          </tr>
+          <tr>
+            <td class="mono">106188870_855001</td>
+            <td>Cipo Кроссовки беговые чёрный 28<div class="help">Cipo</div></td>
+            <td>23 990 ₸ · 8</td>
+            <td><span class="tag t-alias">Найден по старому артикулу</span></td>
+            <td>SH1023 · чёрный, 28</td>
+            <td class="mono">SH1023-BK-28</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+
+    <div style="display: flex; flex-wrap: wrap; gap: 12px; align-items: center; justify-content: space-between">
+      <p class="help" style="margin: 0; max-width: 640px">Если выбрали «Сменю в кабинете» — сначала измените артикул в кабинете («Изменить»), затем примените сопоставление. Старые заказы и отчёты по автоартикулу сопоставятся через алиас.</p>
+      <div style="display: flex; flex-wrap: wrap; gap: 8px">
+        <button class="btn" type="button">Отмена</button>
+        <button class="btn btn-primary" type="button">Применить сопоставление · 3</button>
+      </div>
+    </div>
+  </main>
+</div>
+</body>
+</html>

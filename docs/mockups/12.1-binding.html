@@ -1,0 +1,157 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<title>Ожидают привязки — макет</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&amp;family=JetBrains+Mono:wght@400;500&amp;display=swap" rel="stylesheet">
+<style>
+body{margin:0;background:#f5f5f5}
+a{color:#0958d9;text-decoration:none}a:hover{color:#003eb3;text-decoration:underline}
+.help{font-size:12px;color:#595959;line-height:1.5}
+.inp{box-sizing:border-box;height:32px;border:1px solid #d9d9d9;border-radius:6px;padding:0 11px;font:inherit;font-size:14px;color:#1f1f1f;background:#fff}
+.mono{font-family:'JetBrains Mono',ui-monospace,monospace}
+.tag{display:inline-flex;align-items:center;height:22px;padding:0 8px;border-radius:4px;font-size:12px;font-weight:500;border:1px solid;white-space:nowrap}
+.t-wait{color:#ad4e00;background:#fff7e6;border-color:#ffd591}
+.t-card{color:#0958d9;background:#e6f4ff;border-color:#91caff}
+.t-bad{color:#a8071a;background:#fff1f0;border-color:#ffa39e}
+.t-ok{color:#237804;background:#f6ffed;border-color:#b7eb8f}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:36px;padding:0 15px;border-radius:6px;font:inherit;font-size:14px;cursor:pointer;border:1px solid #d9d9d9;background:#fff;color:#1f1f1f}
+.btn-primary{background:#1677ff;border-color:#1677ff;color:#fff}
+.btn-sm{min-height:28px;padding:0 10px;font-size:13px}
+.card{background:#fff;border:1px solid #f0f0f0;border-radius:8px}
+.chip{display:inline-flex;align-items:center;gap:6px;min-height:32px;padding:0 12px;border-radius:16px;border:1px solid #d9d9d9;background:#fff;font:inherit;font-size:13px;color:#262626;cursor:pointer}
+.chip-on{border-color:#1677ff;color:#0958d9;background:#e6f4ff}
+th{text-align:left;font-weight:500;font-size:12px;color:#595959;padding:10px 12px;background:#fafafa;border-bottom:1px solid #f0f0f0;white-space:nowrap}
+td{padding:12px;border-bottom:1px solid #f0f0f0;font-size:13px;vertical-align:top}
+</style>
+</head>
+<body>
+<div style="font-family: Inter, system-ui, sans-serif; color: #1f1f1f; min-height: 100%; font-size: 14px">
+  <header style="display: flex; flex-wrap: wrap; align-items: center; gap: 12px 24px; padding: 12px 24px; background: #fff; border-bottom: 1px solid #f0f0f0">
+    <strong style="font-size: 16px">kaspishop</strong>
+    <nav aria-label="Путь" style="display: flex; gap: 8px; color: #595959; font-size: 13px; flex: 1 1 320px">
+      <a href="#">Kaspi</a><span aria-hidden="true">/</span><span style="color: #1f1f1f">Ожидают привязки</span>
+    </nav>
+    <label style="display: flex; align-items: center; gap: 8px; font-size: 13px; color: #595959">Организация
+      <select class="inp" style="width: 200px"><option>ИП «Магазин 1»</option><option>ТОО «Магазин 2»</option></select>
+    </label>
+  </header>
+
+  <main style="max-width: 1200px; margin: 0 auto; padding: 24px; display: flex; flex-direction: column; gap: 16px">
+    <div style="display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 12px">
+      <div>
+        <h1 style="margin: 0 0 4px; font-size: 22px; font-weight: 600">Ожидают привязки</h1>
+        <p class="help" style="margin: 0; font-size: 13px">Офферы, которые ещё не продаются: ждут привязки в кабинете, ждут модерации новой карточки или привязаны не к той карточке.</p>
+      </div>
+      <div style="display: flex; flex-wrap: wrap; gap: 8px">
+        <button class="btn" type="button">Проверить привязку сейчас</button>
+        <button class="btn btn-primary" type="button">Пересобрать прайс-лист сейчас</button>
+      </div>
+    </div>
+
+    <div role="status" style="display: flex; flex-wrap: wrap; gap: 8px 16px; align-items: center; padding: 12px 16px; background: #fff7e6; border: 1px solid #ffd591; border-radius: 8px; font-size: 13px">
+      <strong style="color: #873800">Есть остаток, но не продаётся: 25 шт по 4 вариантам.</strong>
+      <span style="color: #613400">Каждый день без привязки — упущенные продажи.</span>
+    </div>
+
+    <div style="display: flex; flex-wrap: wrap; gap: 8px" role="group" aria-label="Фильтр по статусу">
+      <button class="chip chip-on" type="button">Ждут привязки <b>3</b></button>
+      <button class="chip" type="button">Карточка создаётся <b>1</b></button>
+      <button class="chip" type="button">Расхождение <b>1</b></button>
+      <button class="chip" type="button">Привязаны за 7 дней <b>6</b></button>
+      <input class="inp" placeholder="SKU или название" aria-label="Поиск" style="flex: 1 1 200px; min-width: 160px">
+    </div>
+
+    <div class="card" style="overflow-x: auto">
+      <table style="width: 100%; border-collapse: collapse; min-width: 920px">
+        <thead>
+          <tr><th>SKU</th><th>Название в прайс-листе</th><th>Ожидаемая карточка</th><th>Остаток</th><th>Откуда</th><th>Ждёт</th><th>Статус</th><th><span style="position: absolute; left: -9999px">Действия</span></th></tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td class="mono">SH1023-BK-27</td>
+            <td>Cipo Кроссовки беговые чёрный 27</td>
+            <td><a href="#" class="mono">106188867 ↗</a></td>
+            <td>12</td>
+            <td>Прайс-лист · 28.11</td>
+            <td>2 дня</td>
+            <td><span class="tag t-wait">Ждёт привязки</span></td>
+            <td><button class="btn btn-sm" type="button">Скопировать название</button></td>
+          </tr>
+          <tr>
+            <td class="mono">SH1023-BK-28</td>
+            <td>Cipo Кроссовки беговые чёрный 28</td>
+            <td><a href="#" class="mono">106188870 ↗</a></td>
+            <td>8</td>
+            <td>Прайс-лист · 28.11</td>
+            <td>2 дня</td>
+            <td><span class="tag t-wait">Ждёт привязки</span></td>
+            <td><button class="btn btn-sm" type="button">Скопировать название</button></td>
+          </tr>
+          <tr>
+            <td class="mono">1710-yellow</td>
+            <td>Cipo Ботинки оранжевый 1710-yellow</td>
+            <td><span style="color: #ad4e00">не указана</span><div class="help">нечем сверить при привязке</div></td>
+            <td>5</td>
+            <td>Прайс-лист · 25.11</td>
+            <td>5 дней</td>
+            <td><span class="tag t-wait">Ждёт привязки</span></td>
+            <td><a class="btn btn-sm" href="12.1-offer.html" style="text-decoration: none">Указать карточку</a></td>
+          </tr>
+          <tr style="background: #fffbfb">
+            <td class="mono">PEN555A-BL</td>
+            <td>Ручка шариковая синяя PEN555A</td>
+            <td><span class="mono">100500100</span></td>
+            <td>0</td>
+            <td>Прайс-лист</td>
+            <td>—</td>
+            <td><span class="tag t-bad">Расхождение</span></td>
+            <td><button class="btn btn-sm" type="button">Разобрать</button></td>
+          </tr>
+          <tr>
+            <td class="mono">F-4393-red-33</td>
+            <td>Amelly Ботинки красный F-4393-red</td>
+            <td><span class="help">новая, код появится после модерации</span></td>
+            <td>0</td>
+            <td>API · 27.11</td>
+            <td>1 день</td>
+            <td><span class="tag t-card">Карточка создаётся</span></td>
+            <td><a class="btn btn-sm" href="12.3-imports.html" style="text-decoration: none">Загрузка</a></td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+
+    <div style="display: flex; flex-wrap: wrap; gap: 16px; align-items: flex-start">
+      <section class="card" style="flex: 999 1 520px; min-width: 0; padding: 20px 24px; display: flex; flex-direction: column; gap: 10px; border-color: #ffa39e">
+        <div style="display: flex; flex-wrap: wrap; gap: 8px; align-items: center">
+          <h2 style="margin: 0; font-size: 15px; font-weight: 600">Расхождение: PEN555A-BL</h2>
+          <span class="tag t-bad">Привязан не к той карточке</span>
+        </div>
+        <p style="margin: 0; font-size: 13px; line-height: 1.6">Ожидалась карточка <span class="mono">100500100</span>, а заказ <a href="#" class="mono">1163817217</a> пришёл с карточкой <span class="mono">100500200</span>. На витрине карточки 100500100 вашего предложения нет.</p>
+        <ol style="margin: 0; padding-left: 20px; font-size: 13px; line-height: 1.6">
+          <li>Если ошиблись в кабинете: найдите правильную карточку и укажите в ней тот же SKU <span class="mono">PEN555A-BL</span> — проверка до 15 минут.</li>
+          <li>Если ошиблись в системе: примите код из заказа.</li>
+        </ol>
+        <div style="display: flex; flex-wrap: wrap; gap: 8px">
+          <button class="btn" type="button">Перепривязал в кабинете — проверить</button>
+          <button class="btn" type="button">Принять 100500200</button>
+        </div>
+      </section>
+
+      <section class="card" style="flex: 1 1 340px; min-width: 0; padding: 20px 24px; display: flex; flex-direction: column; gap: 8px">
+        <h2 style="margin: 0; font-size: 15px; font-weight: 600">Привязка в кабинете</h2>
+        <ol style="margin: 0; padding-left: 20px; font-size: 13px; line-height: 1.6">
+          <li>Оффер с ценой уже в прайс-листе — Kaspi читает его раз в час.</li>
+          <li>«Нераспознанные товары» → «Без привязки» → найдите строку по SKU.</li>
+          <li>Поиск карточки идёт по названию — сверьте код с колонкой «Ожидаемая карточка», цвет и размер — по фото.</li>
+          <li>«Привязать». Не «Добавить новый товар».</li>
+        </ol>
+        <p class="help" style="margin: 0">Система подтверждает привязку сама: по витрине раз в час или по первому заказу.</p>
+      </section>
+    </div>
+  </main>
+</div>
+</body>
+</html>

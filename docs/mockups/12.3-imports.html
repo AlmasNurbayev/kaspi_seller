@@ -1,0 +1,122 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<title>Загрузки карточек на Kaspi — макет</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&amp;family=JetBrains+Mono:wght@400;500&amp;display=swap" rel="stylesheet">
+<style>
+body{margin:0;background:#f5f5f5}
+a{color:#0958d9;text-decoration:none}a:hover{color:#003eb3;text-decoration:underline}
+.help{font-size:12px;color:#595959;line-height:1.5}
+.inp{box-sizing:border-box;height:32px;border:1px solid #d9d9d9;border-radius:6px;padding:0 11px;font:inherit;font-size:14px;color:#1f1f1f;background:#fff}
+.mono{font-family:'JetBrains Mono',ui-monospace,monospace}
+.tag{display:inline-flex;align-items:center;height:22px;padding:0 8px;border-radius:4px;font-size:12px;font-weight:500;border:1px solid;white-space:nowrap}
+.t-ok{color:#237804;background:#f6ffed;border-color:#b7eb8f}
+.t-info{color:#0958d9;background:#e6f4ff;border-color:#91caff}
+.t-warn{color:#ad4e00;background:#fff7e6;border-color:#ffd591}
+.t-bad{color:#a8071a;background:#fff1f0;border-color:#ffa39e}
+.t-gray{color:#434343;background:#fafafa;border-color:#d9d9d9}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:36px;padding:0 15px;border-radius:6px;font:inherit;font-size:14px;cursor:pointer;border:1px solid #d9d9d9;background:#fff;color:#1f1f1f}
+.btn-sm{min-height:28px;padding:0 10px;font-size:13px}
+.card{background:#fff;border:1px solid #f0f0f0;border-radius:8px}
+.chip{display:inline-flex;align-items:center;gap:6px;min-height:32px;padding:0 12px;border-radius:16px;border:1px solid #d9d9d9;background:#fff;font:inherit;font-size:13px;color:#262626;cursor:pointer}
+.chip-on{border-color:#1677ff;color:#0958d9;background:#e6f4ff}
+th{text-align:left;font-weight:500;font-size:12px;color:#595959;padding:10px 12px;background:#fafafa;border-bottom:1px solid #f0f0f0;white-space:nowrap}
+td{padding:12px;border-bottom:1px solid #f0f0f0;font-size:13px;vertical-align:top}
+</style>
+</head>
+<body>
+<div style="font-family: Inter, system-ui, sans-serif; color: #1f1f1f; min-height: 100%; font-size: 14px">
+  <header style="display: flex; flex-wrap: wrap; align-items: center; gap: 12px 24px; padding: 12px 24px; background: #fff; border-bottom: 1px solid #f0f0f0">
+    <strong style="font-size: 16px">kaspishop</strong>
+    <nav aria-label="Путь" style="display: flex; gap: 8px; color: #595959; font-size: 13px; flex: 1 1 320px">
+      <a href="#">Kaspi</a><span aria-hidden="true">/</span><span style="color: #1f1f1f">Загрузки карточек</span>
+    </nav>
+    <label style="display: flex; align-items: center; gap: 8px; font-size: 13px; color: #595959">Организация
+      <select class="inp" style="width: 200px"><option>ИП «Магазин 1»</option></select>
+    </label>
+  </header>
+
+  <main style="max-width: 1200px; margin: 0 auto; padding: 24px; display: flex; flex-direction: column; gap: 16px">
+    <div>
+      <h1 style="margin: 0 0 4px; font-size: 22px; font-weight: 600">Загрузки карточек на Kaspi</h1>
+      <p class="help" style="margin: 0; font-size: 13px">Каждая отправка с экрана «Новая карточка Kaspi». Итог по SKU система забирает из Kaspi каждые 5 минут.</p>
+    </div>
+
+    <div style="display: flex; flex-wrap: wrap; gap: 8px" role="group" aria-label="Фильтр">
+      <button class="chip chip-on" type="button">Все <b>4</b></button>
+      <button class="chip" type="button">В работе <b>1</b></button>
+      <button class="chip" type="button">Требуют правки <b>1</b></button>
+      <button class="chip" type="button">Есть ошибки <b>1</b></button>
+    </div>
+
+    <div class="card" style="overflow-x: auto">
+      <table style="width: 100%; border-collapse: collapse; min-width: 920px">
+        <thead><tr><th>Когда</th><th>Модель · цвет</th><th>Товаров</th><th>Код загрузки</th><th>Статус</th><th>Итог по SKU</th><th>Кто</th></tr></thead>
+        <tbody>
+          <tr>
+            <td>28.11, 14:20</td>
+            <td><a href="12.3-new-card.html">F-4393 · red</a></td>
+            <td>4</td>
+            <td class="help">—</td>
+            <td><span class="tag t-gray">В очереди</span></td>
+            <td class="help">ещё не отправлена</td>
+            <td>Менеджер</td>
+          </tr>
+          <tr style="background: #f7fbff">
+            <td>28.11, 13:02</td>
+            <td><a href="#">B-4706 · GRY</a></td>
+            <td>7</td>
+            <td class="mono" style="font-size: 12px">076f1ba2-…-51656ddbd8de</td>
+            <td><span class="tag t-ok">Обработана</span></td>
+            <td>7 из 7 <span class="mono" style="font-size: 12px">FINISHED</span></td>
+            <td>Менеджер</td>
+          </tr>
+          <tr>
+            <td colspan="7" style="background: #f7fbff; padding: 0 12px 16px">
+              <div style="display: flex; flex-wrap: wrap; gap: 16px; padding-top: 4px">
+                <div style="flex: 1 1 360px; min-width: 0">
+                  <div class="help" style="margin-bottom: 6px">Ответ <span class="mono">import/result</span>: errors 0 · warnings 0 · skipped 0 · total 7</div>
+                  <div style="display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 4px 16px; font-size: 13px">
+                    <span class="mono">B-4706-GRY|19</span><span class="tag t-ok" style="justify-self: start">FINISHED</span>
+                    <span class="mono">B-4706-GRY|20</span><span class="tag t-ok" style="justify-self: start">FINISHED</span>
+                    <span class="mono">B-4706-GRY|21</span><span class="tag t-ok" style="justify-self: start">FINISHED</span>
+                    <span class="help" style="grid-column: 1 / -1">…и ещё 4</span>
+                  </div>
+                </div>
+                <div style="flex: 1 1 320px; min-width: 0; display: flex; flex-direction: column; gap: 8px; font-size: 13px; line-height: 1.5">
+                  <span><span class="tag t-info">Карточка создаётся</span> — офферы ждут модерации Kaspi, итог виден только в кабинете («На проверке», «Требуют доработок», «Отклонены»).</span>
+                  <span class="help">SKU с «|» импорт принял; примет ли их прайс-лист — не проверено.</span>
+                  <a class="btn btn-sm" href="12.1-binding.html" style="align-self: flex-start; text-decoration: none">Открыть в «Ожидают привязки»</a>
+                </div>
+              </div>
+            </td>
+          </tr>
+          <tr>
+            <td>27.11, 18:40</td>
+            <td><a href="12.3-new-card.html">F-4393 · black</a></td>
+            <td>4</td>
+            <td class="help">—</td>
+            <td><span class="tag t-warn">Требует правки</span></td>
+            <td style="max-width: 260px">Перед отправкой справочник изменился: <span class="mono">Shoes*Gender</span> стал обязательным</td>
+            <td>Менеджер</td>
+          </tr>
+          <tr>
+            <td>27.11, 11:15</td>
+            <td><a href="#">SH2001 · white</a></td>
+            <td>5</td>
+            <td class="mono" style="font-size: 12px">[код загрузки]</td>
+            <td><span class="tag t-bad">Есть ошибки</span></td>
+            <td style="max-width: 260px">3 из 5 обработаны, по 2 — ошибка: <span class="help">[текст ошибки Kaspi — формат пока неизвестен]</span></td>
+            <td>Менеджер</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+
+    <p class="help" style="margin: 0">Статусы загрузки в системе: в очереди → отправлена (UPLOADED) → обработана или есть ошибки; «требует правки» — не отправлена, потому что не прошла повторную проверку по свежим справочникам.</p>
+  </main>
+</div>
+</body>
+</html>

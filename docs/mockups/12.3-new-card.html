@@ -1,0 +1,211 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<title>Новая карточка Kaspi — макет</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&amp;family=JetBrains+Mono:wght@400;500&amp;display=swap" rel="stylesheet">
+<style>
+body{margin:0;background:#f5f5f5}
+a{color:#0958d9;text-decoration:none}a:hover{color:#003eb3;text-decoration:underline}
+.lbl{font-size:13px;font-weight:500;color:#262626}
+.req{color:#cf1322;margin-left:2px}
+.help{font-size:12px;color:#595959;line-height:1.5}
+.err{font-size:12px;color:#a8071a;line-height:1.5}
+.inp{box-sizing:border-box;width:100%;height:36px;border:1px solid #d9d9d9;border-radius:6px;padding:0 11px;font:inherit;font-size:14px;color:#1f1f1f;background:#fff}
+.inp-err{border-color:#ff4d4f}
+.ro{background:#fafafa;color:#434343}
+.mono{font-family:'JetBrains Mono',ui-monospace,monospace}
+.tag{display:inline-flex;align-items:center;height:22px;padding:0 8px;border-radius:4px;font-size:12px;font-weight:500;border:1px solid;white-space:nowrap}
+.t-ok{color:#237804;background:#f6ffed;border-color:#b7eb8f}
+.t-info{color:#0958d9;background:#e6f4ff;border-color:#91caff}
+.t-bad{color:#a8071a;background:#fff1f0;border-color:#ffa39e}
+.t-gray{color:#434343;background:#fafafa;border-color:#d9d9d9}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:36px;padding:0 15px;border-radius:6px;font:inherit;font-size:14px;cursor:pointer;border:1px solid #d9d9d9;background:#fff;color:#1f1f1f}
+.btn-primary{background:#1677ff;border-color:#1677ff;color:#fff}
+.btn[disabled]{background:#f5f5f5;border-color:#d9d9d9;color:#8c8c8c;cursor:not-allowed}
+.card{background:#fff;border:1px solid #f0f0f0;border-radius:8px;padding:20px 24px;display:flex;flex-direction:column;gap:16px}
+.h2{margin:0;font-size:16px;font-weight:600;display:flex;align-items:center;gap:10px}
+.num{display:inline-flex;align-items:center;justify-content:center;width:24px;height:24px;border-radius:12px;background:#e6f4ff;color:#0958d9;font-size:12px;font-weight:600}
+.field{display:flex;flex-direction:column;gap:6px;min-width:0}
+.tab{padding:10px 2px;font-size:14px;color:#595959;border-bottom:2px solid transparent}
+.tab-on{color:#0958d9;border-bottom-color:#1677ff;font-weight:500}
+.ph{display:flex;flex-direction:column;justify-content:flex-end;gap:2px;width:120px;height:120px;box-sizing:border-box;padding:8px;border-radius:6px;background:#f0f0f0;border:1px solid #d9d9d9;font-size:11px;color:#434343}
+th{text-align:left;font-weight:500;font-size:12px;color:#595959;padding:10px 12px;background:#fafafa;border-bottom:1px solid #f0f0f0;white-space:nowrap}
+td{padding:10px 12px;border-bottom:1px solid #f0f0f0;font-size:13px;vertical-align:middle}
+</style>
+</head>
+<body>
+<div style="font-family: Inter, system-ui, sans-serif; color: #1f1f1f; min-height: 100%; font-size: 14px">
+  <header style="display: flex; flex-wrap: wrap; align-items: center; gap: 12px 24px; padding: 12px 24px; background: #fff; border-bottom: 1px solid #f0f0f0">
+    <strong style="font-size: 16px">kaspishop</strong>
+    <nav aria-label="Путь" style="display: flex; gap: 8px; color: #595959; font-size: 13px; flex: 1 1 320px">
+      <a href="#">Номенклатура</a><span aria-hidden="true">/</span><a href="#">F-4393 Ботинки Amelly</a><span aria-hidden="true">/</span><span style="color: #1f1f1f">Новая карточка Kaspi</span>
+    </nav>
+    <label style="display: flex; align-items: center; gap: 8px; font-size: 13px; color: #595959">Организация
+      <select class="inp" style="width: 200px; height: 32px"><option>ИП «Магазин 1»</option></select>
+    </label>
+  </header>
+
+  <main style="max-width: 1240px; margin: 0 auto; padding: 24px; display: flex; flex-direction: column; gap: 16px">
+    <div style="display: flex; flex-wrap: wrap; align-items: baseline; gap: 8px 16px">
+      <h1 style="margin: 0; font-size: 22px; font-weight: 600">Новая карточка Kaspi · F-4393 Amelly</h1>
+      <span class="help" style="font-size: 13px">Одна карточка = модель в одном цвете, размеры — товары внутри неё. Импорт идёт токеном ИП «Магазин 1».</span>
+    </div>
+
+    <div style="display: flex; flex-wrap: wrap; gap: 16px; align-items: flex-start">
+      <div style="flex: 999 1 640px; min-width: 0; display: flex; flex-direction: column; gap: 16px">
+
+        <section class="card">
+          <h2 class="h2"><span class="num">1</span>Категория Kaspi</h2>
+          <div class="field">
+            <label class="lbl" for="cat">Категория<span class="req" aria-hidden="true">*</span></label>
+            <div style="position: relative">
+              <input id="cat" class="inp" role="combobox" aria-expanded="true" aria-controls="cat-list" value="ботинки дев" style="padding-right: 36px; border-color: #1677ff">
+              <span aria-hidden="true" style="position: absolute; right: 12px; top: 9px; color: #595959">▾</span>
+            </div>
+            <ul id="cat-list" role="listbox" aria-label="Категории Kaspi" style="margin: 0; padding: 4px; list-style: none; border: 1px solid #f0f0f0; border-radius: 8px; box-shadow: 0 6px 16px rgba(0,0,0,0.08); background: #fff; display: flex; flex-direction: column; gap: 2px">
+              <li role="option" aria-selected="true" style="padding: 8px 12px; border-radius: 6px; background: #e6f4ff; display: flex; flex-wrap: wrap; gap: 4px 12px; align-items: baseline">
+                <b style="font-weight: 600">Ботинки для девочек</b>
+                <span class="mono" style="font-size: 12px; color: #434343">Master - Girl boots</span>
+                <span class="tag t-ok">листовая</span>
+                <span class="help" style="flex-basis: 100%">Обувь › Детская › Для девочек · синонимы: ботинки детские, ботиночки</span>
+              </li>
+              <li role="option" aria-selected="false" style="padding: 8px 12px; border-radius: 6px; display: flex; flex-wrap: wrap; gap: 4px 12px; align-items: baseline">
+                <b style="font-weight: 600">Сапоги для девочек</b>
+                <span class="mono" style="font-size: 12px; color: #434343">Master - Girl knee boots</span>
+                <span class="tag t-ok">листовая</span>
+                <span class="help" style="flex-basis: 100%">Обувь › Детская › Для девочек · синонимы: сапожки</span>
+              </li>
+              <li style="padding: 6px 12px; font-size: 12px; color: #595959">Ищет по русскому названию, синонимам и коду. Нелистовые категории не показываются.</li>
+            </ul>
+            <div style="display: flex; flex-wrap: wrap; gap: 8px; align-items: center">
+              <span class="help">Только из справочника Kaspi. Атрибуты и их значения подгружены 28.11, 10:02 · <a href="#">обновить</a> · <a href="#">добавить синоним</a></span>
+            </div>
+          </div>
+        </section>
+
+        <section class="card">
+          <h2 class="h2"><span class="num">2</span>Общее для всех цветов</h2>
+          <div style="display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 16px">
+            <div class="field"><label class="lbl" for="brand">Бренд<span class="req" aria-hidden="true">*</span></label><input id="brand" class="inp" value="Amelly"></div>
+            <div class="field"><label class="lbl" for="mc">Артикул производителя<span class="req" aria-hidden="true">*</span></label><input id="mc" class="inp mono" value="F-4393"></div>
+          </div>
+          <p class="help" style="margin: 0">Характеристики категории. Значения со списком — только выбор из справочника Kaspi, вручную не вводятся. <span class="req">*</span> — <span class="mono">mandatory: true</span>.</p>
+          <div style="display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 16px">
+            <div class="field">
+              <label class="lbl" for="a1"><span class="mono">Shoes*Model</span><span class="req" aria-hidden="true">*</span></label>
+              <select id="a1" class="inp"><option>ботинки</option></select>
+            </div>
+            <div class="field">
+              <label class="lbl" for="a2"><span class="mono">Shoes*Gender</span><span class="req" aria-hidden="true">*</span></label>
+              <select id="a2" class="inp inp-err" aria-invalid="true" aria-describedby="a2e"><option>— выберите из справочника —</option></select>
+              <span id="a2e" class="err">Обязательный атрибут категории</span>
+            </div>
+            <div class="field">
+              <label class="lbl" for="a3"><span class="mono">Shoes*Material</span></label>
+              <select id="a3" class="inp"><option>натуральная кожа</option></select>
+            </div>
+            <div class="field">
+              <label class="lbl" for="a4"><span class="mono">Shoes*Season</span></label>
+              <select id="a4" class="inp"><option>демисезон</option></select>
+            </div>
+          </div>
+          <a href="#" style="font-size: 13px">Показать все атрибуты категории</a>
+        </section>
+
+        <section class="card">
+          <h2 class="h2"><span class="num">3</span>Цвета — каждый цвет станет отдельной карточкой</h2>
+          <div role="tablist" style="display: flex; flex-wrap: wrap; gap: 0 24px; border-bottom: 1px solid #f0f0f0">
+            <span class="tab tab-on" role="tab" aria-selected="true">red · 4 размера</span>
+            <span class="tab" role="tab">black · 4 размера <span class="tag t-bad" style="margin-left: 4px">нет фото</span></span>
+          </div>
+
+          <div style="display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 16px">
+            <div class="field">
+              <label class="lbl" for="mcode"><span class="mono">Shoes*Manufacturer code</span> и <span class="mono">familyId</span></label>
+              <input id="mcode" class="inp mono" value="F-4393-red">
+              <span class="help">Артикул производителя + цвет. По нему новые размеры потом добавятся в эту же карточку.</span>
+            </div>
+            <div class="field">
+              <label class="lbl" for="col"><span class="mono">Shoes*Colour</span><span class="req" aria-hidden="true">*</span></label>
+              <div style="display: flex; gap: 8px; align-items: center">
+                <span class="mono" style="padding: 0 10px; height: 36px; display: inline-flex; align-items: center; background: #fafafa; border: 1px solid #f0f0f0; border-radius: 6px">red</span>
+                <span aria-hidden="true">→</span>
+                <select id="col" class="inp" style="flex: 1"><option>красный</option></select>
+              </div>
+              <span class="help">Соответствие запомнено: в следующий раз подставится само.</span>
+            </div>
+          </div>
+
+          <div class="field">
+            <label class="lbl" for="title">Название на витрине<span class="req" aria-hidden="true">*</span></label>
+            <input id="title" class="inp" value="Amelly Ботинки красный F-4393-red">
+            <span class="help">Без названия категории в начале. 34 / 1024</span>
+          </div>
+          <div class="field">
+            <label class="lbl" for="desc">Описание</label>
+            <textarea id="desc" class="inp" style="height: 72px; padding: 8px 11px; resize: vertical">удобные мягкие ботинки</textarea>
+            <span class="help">22 / 7000</span>
+          </div>
+
+          <div class="field">
+            <span class="lbl">Фото<span class="req" aria-hidden="true">*</span> <span class="help" style="font-weight: 400">— общие для всех размеров цвета, первое главное</span></span>
+            <div style="display: flex; flex-wrap: wrap; gap: 12px">
+              <div class="ph" role="img" aria-label="Фото 1, главное"><span style="font-weight: 600">Фото 1 · главное</span><span>1200×1200 · 380 КБ ✓</span></div>
+              <div class="ph" role="img" aria-label="Фото 2"><span style="font-weight: 600">Фото 2</span><span>1200×1200 · 410 КБ ✓</span></div>
+              <div class="ph" role="img" aria-label="Фото 3"><span style="font-weight: 600">Фото 3</span><span>1200×1200 · 395 КБ ✓</span></div>
+              <button class="btn" type="button" style="width: 120px; height: 120px; flex-direction: column; gap: 4px; border-style: dashed">＋<span style="font-size: 12px">Загрузить или ссылка</span></button>
+            </div>
+            <span class="help">Источник: ссылки на сайт магазина. От 500×500 до 5000×5000, до 25 МБ, без водяных знаков, товар в фокусе, без упаковки.</span>
+          </div>
+        </section>
+
+        <section class="card">
+          <h2 class="h2"><span class="num">4</span>Размеры цвета red</h2>
+          <div style="overflow-x: auto">
+            <table style="width: 100%; border-collapse: collapse; min-width: 640px">
+              <thead><tr><th><span style="position: absolute; left: -9999px">Отправлять</span></th><th>SKU оффера</th><th><span class="mono">Shoes*Size</span></th><th><span class="mono">Shoes*Manufacturer size</span></th><th>Штрихкод</th><th>Статус</th></tr></thead>
+              <tbody>
+                <tr><td><input type="checkbox" checked aria-label="Отправлять F-4393-red-33"></td><td class="mono">F-4393-red-33</td><td>33</td><td>33</td><td class="mono">—</td><td><span class="tag t-gray">новый</span></td></tr>
+                <tr><td><input type="checkbox" checked aria-label="Отправлять F-4393-red-34"></td><td class="mono">F-4393-red-34</td><td>34</td><td>34</td><td class="mono">—</td><td><span class="tag t-gray">новый</span></td></tr>
+                <tr><td><input type="checkbox" checked aria-label="Отправлять F-4393-red-35"></td><td class="mono">F-4393-red-35</td><td>35</td><td>35</td><td class="mono">—</td><td><span class="tag t-gray">новый</span></td></tr>
+                <tr><td><input type="checkbox" checked aria-label="Отправлять F-4393-red-36"></td><td class="mono">F-4393-red-36</td><td>36</td><td>36</td><td class="mono">—</td><td><span class="tag t-gray">новый</span></td></tr>
+              </tbody>
+            </table>
+          </div>
+          <p class="help" style="margin: 0">SKU = артикул варианта, создаётся оффер в организации. Размер подставлен из варианта и сверен со справочником <span class="mono">Shoes*Size</span>.</p>
+        </section>
+      </div>
+
+      <aside style="flex: 1 1 320px; min-width: 0; display: flex; flex-direction: column; gap: 16px">
+        <section class="card" style="gap: 12px">
+          <h2 class="h2" style="font-size: 15px">Проверка</h2>
+          <div style="display: flex; flex-wrap: wrap; gap: 6px"><span class="tag t-bad">2 ошибки</span><span class="tag t-info">8 товаров</span></div>
+          <ul style="margin: 0; padding: 0; list-style: none; display: flex; flex-direction: column; gap: 10px; font-size: 13px; line-height: 1.5">
+            <li style="padding: 10px 12px; background: #fff1f0; border-radius: 6px"><b>Shoes*Gender</b> — обязательный атрибут категории не заполнен. <a href="#a2">Перейти</a></li>
+            <li style="padding: 10px 12px; background: #fff1f0; border-radius: 6px"><b>black</b> — нет ни одного фото. <span class="mono" style="font-size: 11px">JSON_SCHEMA_MIN_ITEMS</span></li>
+          </ul>
+          <p class="help" style="margin: 0">Проверка по схеме Kaspi (копия от 28.11), обязательным атрибутам и справочникам значений.</p>
+          <div style="display: flex; flex-direction: column; gap: 8px">
+            <button class="btn" type="button">Проверить</button>
+            <button class="btn" type="button">Показать JSON</button>
+            <label class="field"><span class="lbl">Что отправить</span><select class="inp"><option>Цвет red · 4 товара</option><option>Все цвета · 8 товаров</option></select></label>
+            <button class="btn btn-primary" type="button" disabled>Отправить на Kaspi</button>
+            <span class="help">Станет доступно после проверки без ошибок. Отправка встаёт в очередь, результат — в «Загрузках карточек».</span>
+          </div>
+        </section>
+        <section class="card" style="gap: 8px">
+          <h2 class="h2" style="font-size: 15px">После отправки</h2>
+          <ol style="margin: 0; padding-left: 20px; font-size: 13px; line-height: 1.6">
+            <li>Kaspi обрабатывает загрузку — итог по каждому SKU.</li>
+            <li>Модерация до 3 рабочих дней — её итог виден только в кабинете.</li>
+            <li>Цена и остаток уходят прайс-листом, код карточки придёт с первым заказом.</li>
+          </ol>
+        </section>
+      </aside>
+    </div>
+  </main>
+</div>
+</body>
+</html>

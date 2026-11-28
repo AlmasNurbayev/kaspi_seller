@@ -1,0 +1,454 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<title>Загрузка выписки Kaspi Pay — эскиз</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;family=JetBrains+Mono:wght@400;500&amp;display=swap" rel="stylesheet">
+<style>
+body{margin:0;background:#f5f5f5;font-family:Inter,system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;color:#1f1f1f;font-size:14px;line-height:1.55}
+a{color:#0958d9;text-decoration:none}a:hover{color:#003eb3}
+.card{background:#fff;border:1px solid #f0f0f0;border-radius:8px;min-width:0}
+.ch{padding:12px 16px;border-bottom:1px solid #f0f0f0;font-weight:600;display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:8px}
+.cb{padding:16px}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:6px;min-height:32px;padding:0 15px;border-radius:6px;border:1px solid #d9d9d9;background:#fff;color:#1f1f1f;font:inherit;font-size:14px;cursor:pointer;white-space:nowrap;box-sizing:border-box}
+.btn.p{background:#0958d9;border-color:#0958d9;color:#fff}
+.btn.s{min-height:24px;padding:0 8px;font-size:12.5px;border-radius:4px}
+.in{min-height:28px;box-sizing:border-box;padding:2px 8px;border:1px solid #d9d9d9;border-radius:6px;font:inherit;font-size:13px;background:#fff;color:#1f1f1f}
+.in.need{border-color:#fa8c16;background:#fffbf0}
+.tag{display:inline-block;padding:0 7px;font-size:12px;line-height:20px;border-radius:4px;border:1px solid #d9d9d9;background:#fafafa;color:#434343;white-space:nowrap;font-weight:400}
+.tag.g{background:#f6ffed;border-color:#b7eb8f;color:#237804}.tag.b{background:#e6f4ff;border-color:#91caff;color:#0958d9}
+.tag.o{background:#fff7e6;border-color:#ffd591;color:#ad4e00}
+table.t{width:100%;border-collapse:collapse;font-size:13px}
+.t th{background:#fafafa;text-align:left;font-weight:600;padding:8px 10px;border-bottom:1px solid #f0f0f0;white-space:nowrap}
+.t td{padding:8px 10px;border-bottom:1px solid #f0f0f0;vertical-align:middle}
+.t .n{text-align:right;font-variant-numeric:tabular-nums;white-space:nowrap}
+.t tr.need td{background:#fffbf0}
+.plus{color:#237804}.minus{color:#1f1f1f}
+.mut{color:#595959}.mono{font-family:"JetBrains Mono",ui-monospace,Menlo,monospace;font-size:12.5px}
+.tw{overflow-x:auto}
+.eq{display:flex;flex-wrap:wrap;align-items:center;gap:10px 14px;font-variant-numeric:tabular-nums}
+.eq .k{font-size:12px;color:#595959}.eq .v{font-size:17px;font-weight:600}
+.eq .op{font-size:18px;color:#595959}
+</style>
+<style>
+
+</style>
+</head>
+<body>
+<div style="display: flex; flex-wrap: wrap; align-items: stretch; min-height: 100vh">
+  <div style="flex: 1 1 232px; max-width: 100%; background: #ffffff; border-right: 1px solid #f0f0f0">
+    
+
+<nav aria-label="Главное меню" style="width: 100%; height: 100%; min-height: 100%; box-sizing: border-box; background: #ffffff; font-family: Inter, system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif; color: #1f1f1f; font-size: 14px; display: flex; flex-direction: column">
+  <div style="display: flex; align-items: center; gap: 10px; padding: 16px 16px 12px">
+    <div aria-hidden="true" style="width: 28px; height: 28px; border-radius: 7px; background: #0958d9; color: #ffffff; display: flex; align-items: center; justify-content: center; font-weight: 700; font-size: 15px">k</div>
+    <div style="font-weight: 700; font-size: 16px; letter-spacing: -0.01em">kaspishop</div>
+  </div>
+  <div style="padding: 0 12px 12px">
+    <button type="button" aria-label="Сменить организацию" style="width: 100%; min-height: 44px; display: flex; align-items: center; gap: 8px; padding: 6px 10px; border: 1px solid #d9d9d9; border-radius: 8px; background: #fafafa; font: inherit; color: #1f1f1f; cursor: pointer; text-align: left">
+      <span style="display: inline-flex; align-items: center; justify-content: center; width: 28px; height: 24px; border-radius: 4px; background: #e6f4ff; color: #0958d9; font-weight: 600; font-size: 12px">IV</span>
+      <span style="flex: 1; min-width: 0; display: flex; flex-direction: column; line-height: 1.25">
+        <span style="font-weight: 500; font-size: 13px; white-space: nowrap; overflow: hidden; text-overflow: ellipsis">ИП Иванов</span>
+        <span style="font-size: 12px; color: #595959">организация</span>
+      </span>
+      <svg aria-hidden="true" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="#595959" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 10l5 5 5-5"></path></svg>
+    </button>
+  </div>
+  <div style="flex: 1; padding: 0 8px 16px; display: flex; flex-direction: column">
+    
+      <div style="padding: 14px 8px 4px; font-size: 12px; font-weight: 600; color: #595959; letter-spacing: 0.02em">Kaspi</div>
+      
+        
+        
+          <a href="doc-orders.html" style="display: flex; align-items: center; justify-content: space-between; gap: 8px; min-height: 36px; padding: 0 10px; border-radius: 6px; color: #1f1f1f; text-decoration: none">
+            <span>Заказы</span>
+            <span style="min-width: 20px; height: 20px; padding: 0 6px; box-sizing: border-box; border-radius: 10px; background: #0958d9; color: #ffffff; font-size: 12px; line-height: 20px; text-align: center">3</span>
+          </a>
+        
+        
+      
+        
+        
+        
+          <div style="display: flex; align-items: center; min-height: 36px; padding: 0 10px; color: #1f1f1f">Возвраты</div>
+        
+      
+    
+      <div style="padding: 14px 8px 4px; font-size: 12px; font-weight: 600; color: #595959; letter-spacing: 0.02em">Документы</div>
+      
+        
+        
+          <a href="doc-journal.html" style="display: flex; align-items: center; justify-content: space-between; gap: 8px; min-height: 36px; padding: 0 10px; border-radius: 6px; color: #1f1f1f; text-decoration: none">
+            <span>Журнал документов</span>
+            
+          </a>
+        
+        
+      
+        
+        
+          <a href="doc-receipt-list.html" style="display: flex; align-items: center; justify-content: space-between; gap: 8px; min-height: 36px; padding: 0 10px; border-radius: 6px; color: #1f1f1f; text-decoration: none">
+            <span>Поступления</span>
+            
+          </a>
+        
+        
+      
+        
+        
+        
+          <div style="display: flex; align-items: center; min-height: 36px; padding: 0 10px; color: #1f1f1f">Списания</div>
+        
+      
+        
+        
+        
+          <div style="display: flex; align-items: center; min-height: 36px; padding: 0 10px; color: #1f1f1f">Перемещения</div>
+        
+      
+        
+        
+        
+          <div style="display: flex; align-items: center; min-height: 36px; padding: 0 10px; color: #1f1f1f">Инвентаризация</div>
+        
+      
+        
+        
+          <a href="doc-price-set.html" style="display: flex; align-items: center; justify-content: space-between; gap: 8px; min-height: 36px; padding: 0 10px; border-radius: 6px; color: #1f1f1f; text-decoration: none">
+            <span>Установка цен</span>
+            
+          </a>
+        
+        
+      
+        
+        
+          <a href="doc-cash-op-mobile.html" style="display: flex; align-items: center; justify-content: space-between; gap: 8px; min-height: 36px; padding: 0 10px; border-radius: 6px; color: #1f1f1f; text-decoration: none">
+            <span>Расходы и приходы</span>
+            
+          </a>
+        
+        
+      
+    
+      <div style="padding: 14px 8px 4px; font-size: 12px; font-weight: 600; color: #595959; letter-spacing: 0.02em">Загрузки</div>
+      
+        
+        
+          <a href="proc-catalog-import.html" style="display: flex; align-items: center; justify-content: space-between; gap: 8px; min-height: 36px; padding: 0 10px; border-radius: 6px; color: #1f1f1f; text-decoration: none">
+            <span>Импорт каталога Kaspi</span>
+            
+          </a>
+        
+        
+      
+        
+        
+          <a href="proc-sales-report.html" style="display: flex; align-items: center; justify-content: space-between; gap: 8px; min-height: 36px; padding: 0 10px; border-radius: 6px; color: #1f1f1f; text-decoration: none">
+            <span>Отчёт «Продажи»</span>
+            
+          </a>
+        
+        
+      
+        
+          <a href="proc-bank-import.html" aria-current="page" style="display: flex; align-items: center; justify-content: space-between; gap: 8px; min-height: 36px; padding: 0 10px; border-radius: 6px; background: #e6f4ff; color: #0958d9; font-weight: 500; text-decoration: none">
+            <span>Выписка Kaspi Pay</span>
+            
+          </a>
+        
+        
+        
+      
+        
+        
+          <a href="proc-unmatched.html" style="display: flex; align-items: center; justify-content: space-between; gap: 8px; min-height: 36px; padding: 0 10px; border-radius: 6px; color: #1f1f1f; text-decoration: none">
+            <span>Несопоставленное</span>
+            <span style="min-width: 20px; height: 20px; padding: 0 6px; box-sizing: border-box; border-radius: 10px; background: #ad4e00; color: #ffffff; font-size: 12px; line-height: 20px; text-align: center">14</span>
+          </a>
+        
+        
+      
+    
+      <div style="padding: 14px 8px 4px; font-size: 12px; font-weight: 600; color: #595959; letter-spacing: 0.02em">Справочники</div>
+      
+        
+        
+          <a href="ref-catalog.html" style="display: flex; align-items: center; justify-content: space-between; gap: 8px; min-height: 36px; padding: 0 10px; border-radius: 6px; color: #1f1f1f; text-decoration: none">
+            <span>Номенклатура</span>
+            
+          </a>
+        
+        
+      
+        
+        
+          <a href="ref-organization.html" style="display: flex; align-items: center; justify-content: space-between; gap: 8px; min-height: 36px; padding: 0 10px; border-radius: 6px; color: #1f1f1f; text-decoration: none">
+            <span>Организации</span>
+            
+          </a>
+        
+        
+      
+        
+        
+        
+          <div style="display: flex; align-items: center; min-height: 36px; padding: 0 10px; color: #1f1f1f">Склады</div>
+        
+      
+        
+        
+        
+          <div style="display: flex; align-items: center; min-height: 36px; padding: 0 10px; color: #1f1f1f">Контрагенты</div>
+        
+      
+        
+        
+        
+          <div style="display: flex; align-items: center; min-height: 36px; padding: 0 10px; color: #1f1f1f">Счета</div>
+        
+      
+        
+        
+        
+          <div style="display: flex; align-items: center; min-height: 36px; padding: 0 10px; color: #1f1f1f">Статьи доходов и расходов</div>
+        
+      
+        
+        
+        
+          <div style="display: flex; align-items: center; min-height: 36px; padding: 0 10px; color: #1f1f1f">Пользователи</div>
+        
+      
+    
+      <div style="padding: 14px 8px 4px; font-size: 12px; font-weight: 600; color: #595959; letter-spacing: 0.02em">Отчёты</div>
+      
+        
+        
+        
+          <div style="display: flex; align-items: center; min-height: 36px; padding: 0 10px; color: #1f1f1f">Дашборд</div>
+        
+      
+        
+        
+        
+          <div style="display: flex; align-items: center; min-height: 36px; padding: 0 10px; color: #1f1f1f">Остатки</div>
+        
+      
+        
+        
+        
+          <div style="display: flex; align-items: center; min-height: 36px; padding: 0 10px; color: #1f1f1f">Unit-экономика</div>
+        
+      
+        
+        
+        
+          <div style="display: flex; align-items: center; min-height: 36px; padding: 0 10px; color: #1f1f1f">ОПиУ</div>
+        
+      
+    
+  </div>
+  <div style="border-top: 1px solid #f0f0f0; padding: 12px 16px; display: flex; align-items: center; gap: 10px">
+    <div aria-hidden="true" style="width: 32px; height: 32px; border-radius: 50%; background: #f0f0f0; color: #434343; display: flex; align-items: center; justify-content: center; font-weight: 600; font-size: 13px">А</div>
+    <div style="display: flex; flex-direction: column; line-height: 1.3">
+      <span style="font-size: 13px; font-weight: 500">Администратор</span>
+      <span style="font-size: 12px; color: #595959">роль: admin</span>
+    </div>
+  </div>
+</nav>
+
+  </div>
+  <div style="flex: 999 1 560px; min-width: 0; display: flex; flex-direction: column">
+    <header style="display: flex; flex-wrap: wrap; align-items: center; gap: 12px; padding: 14px 24px; background: #ffffff; border-bottom: 1px solid #f0f0f0">
+      <div style="flex: 1 1 360px; min-width: 0">
+        <div style="font-size: 13px; color: #595959"><a href="doc-journal.html">Журнал документов</a> / Загрузки выписки</div>
+        <h1 style="margin: 0; font-size: 20px; font-weight: 600; display: flex; flex-wrap: wrap; align-items: center; gap: 10px">Выписка Kaspi Pay <span class="mono" style="font-size: 16px">IV-ВП-000012</span> <span class="tag g">проведён</span> <span class="tag o">3 строки не разнесены</span></h1>
+      </div>
+      <button class="btn" type="button">Правила разнесения</button>
+      <button class="btn" type="button">Отменить проведение</button>
+      <button class="btn p" type="button">Перепровести</button>
+    </header>
+    <main style="padding: 20px 24px; display: flex; flex-direction: column; gap: 16px">
+      <div style="display: flex; flex-wrap: wrap; gap: 16px">
+        <section class="card cb" style="flex: 999 1 560px">
+          <div class="mut" style="font-size: 13px; margin-bottom: 8px">Счёт Kaspi Pay · <span class="mono">KZ00 722S 0000 0000 0001</span> · 20.11 – 27.11.2026 · формат 1С · 46 строк</div>
+          <div class="eq">
+            <div><div class="k">Входящий остаток</div><div class="v">1 040 120,00</div></div><span class="op" aria-hidden="true">+</span>
+            <div><div class="k">Поступления</div><div class="v plus">1 395 860,00</div></div><span class="op" aria-hidden="true">−</span>
+            <div><div class="k">Списания</div><div class="v">1 151 420,00</div></div><span class="op" aria-hidden="true">=</span>
+            <div><div class="k">Исходящий остаток</div><div class="v">1 284 560,00</div></div>
+            <span class="tag g">сходится с файлом</span>
+          </div>
+        </section>
+        <section class="card cb" style="flex: 1 1 300px; display: flex; flex-direction: column; gap: 6px; font-size: 13px">
+          <div style="display: flex; justify-content: space-between"><span>По отчёту «Продажи»</span><b style="font-weight: 600">31</b></div>
+          <div style="display: flex; justify-content: space-between"><span>По правилам</span><b style="font-weight: 600">12</b></div>
+          <div style="display: flex; justify-content: space-between; color: #ad4e00"><span>Не разнесено</span><b style="font-weight: 600">3</b></div>
+          <div class="mut" style="font-size: 12px; margin-top: 4px">Деньги по Kaspi Pay учитываются только по выписке.</div>
+        </section>
+      </div>
+      <section class="card">
+        <div class="ch"><span>Строки выписки</span>
+          <span style="display: flex; gap: 14px; font-weight: 400; font-size: 13px"><label style="display: flex; align-items: center; gap: 6px"><input type="checkbox"> Только неразнесённые</label></span>
+        </div>
+        <div class="tw">
+          <table class="t">
+            <thead><tr><th>Дата</th><th>№ док.</th><th>Контрагент</th><th>КНП</th><th>Назначение</th><th class="n">Сумма</th><th>Статья</th><th>Как разнесено</th></tr></thead>
+            <tbody>
+              
+                <tr class="">
+                  <td style="white-space: nowrap">26.11 23:28</td>
+                  <td class="mono">232363795</td>
+                  <td>АО «Kaspi Bank»</td>
+                  <td class="mono">190</td>
+                  <td class="mut" style="max-width: 280px">Продажи с Kaspi.kz за 26.11.2026</td>
+                  <td class="n plus">+412 380,00</td>
+                  <td>
+                    
+                    <span>Поступление от Kaspi · 14 заказов</span>
+                  </td>
+                  <td>
+                    <span class="tag g">отчёт «Продажи»</span>
+                  </td>
+                </tr>
+              
+                <tr class="">
+                  <td style="white-space: nowrap">26.11 23:28</td>
+                  <td class="mono">232363801</td>
+                  <td>ТОО «Kaspi Магазин»</td>
+                  <td class="mono">851</td>
+                  <td class="mut" style="max-width: 280px">Комиссия за 26.11.2026</td>
+                  <td class="n minus">−45 210,40</td>
+                  <td>
+                    
+                    <span>Комиссия Kaspi · сверено ✓</span>
+                  </td>
+                  <td>
+                    <span class="tag g">отчёт «Продажи»</span>
+                  </td>
+                </tr>
+              
+                <tr class="">
+                  <td style="white-space: nowrap">26.11 23:28</td>
+                  <td class="mono">232363802</td>
+                  <td>ТОО «Kaspi Pay»</td>
+                  <td class="mono">851</td>
+                  <td class="mut" style="max-width: 280px">Процессинг за 26.11.2026</td>
+                  <td class="n minus">−3 917,61</td>
+                  <td>
+                    
+                    <span>Процессинг · сверено ✓</span>
+                  </td>
+                  <td>
+                    <span class="tag g">отчёт «Продажи»</span>
+                  </td>
+                </tr>
+              
+                <tr class="">
+                  <td style="white-space: nowrap">26.11 12:10</td>
+                  <td class="mono">232341100</td>
+                  <td>АО «Kaspi Bank»</td>
+                  <td class="mono">190</td>
+                  <td class="mut" style="max-width: 280px">Возврат по заказу 1164108800</td>
+                  <td class="n minus">−18 990,00</td>
+                  <td>
+                    
+                    <span>Возврат покупателю</span>
+                  </td>
+                  <td>
+                    <span class="tag g">отчёт «Продажи»</span>
+                  </td>
+                </tr>
+              
+                <tr class="">
+                  <td style="white-space: nowrap">25.11 20:15</td>
+                  <td class="mono">232300450</td>
+                  <td>—</td>
+                  <td class="mono">342</td>
+                  <td class="mut" style="max-width: 280px">Перевод на карту Kaspi Gold</td>
+                  <td class="n minus">−150 000,00</td>
+                  <td>
+                    
+                    <span>Личные нужды</span>
+                  </td>
+                  <td>
+                    <span class="tag b">правило</span>
+                  </td>
+                </tr>
+              
+                <tr class="">
+                  <td style="white-space: nowrap">25.11 10:00</td>
+                  <td class="mono">232280011</td>
+                  <td>УГД по г. Астана</td>
+                  <td class="mono">010</td>
+                  <td class="mut" style="max-width: 280px">ОПВ за октябрь 2026</td>
+                  <td class="n minus">−21 000,00</td>
+                  <td>
+                    
+                    <span>Налоги и взносы</span>
+                  </td>
+                  <td>
+                    <span class="tag b">правило</span>
+                  </td>
+                </tr>
+              
+                <tr class="need">
+                  <td style="white-space: nowrap">24.11 16:40</td>
+                  <td class="mono">232250777</td>
+                  <td>ТОО «Kaspi Магазин»</td>
+                  <td class="mono">859</td>
+                  <td class="mut" style="max-width: 280px">Оплата услуги «Реклама в Магазине»</td>
+                  <td class="n minus">−15 000,00</td>
+                  <td>
+                    <select class="in need" aria-label="Статья для строки 232250777"><option>Выберите статью…</option><option>Реклама</option><option>Логистика</option><option>Прочие доходы</option></select>
+                    
+                  </td>
+                  <td>
+                    <span class="tag o">не разнесено</span>
+                  </td>
+                </tr>
+              
+                <tr class="need">
+                  <td style="white-space: nowrap">24.11 11:05</td>
+                  <td class="mono">232241900</td>
+                  <td>ТОО «Demo Logistics»</td>
+                  <td class="mono">859</td>
+                  <td class="mut" style="max-width: 280px">Оплата за доставку по счёту 77</td>
+                  <td class="n minus">−8 500,00</td>
+                  <td>
+                    <select class="in need" aria-label="Статья для строки 232241900"><option>Выберите статью…</option><option>Реклама</option><option>Логистика</option><option>Прочие доходы</option></select>
+                    
+                  </td>
+                  <td>
+                    <span class="tag o">не разнесено</span>
+                  </td>
+                </tr>
+              
+                <tr class="need">
+                  <td style="white-space: nowrap">23.11 09:30</td>
+                  <td class="mono">232230010</td>
+                  <td>УГД по г. Астана</td>
+                  <td class="mono">911</td>
+                  <td class="mut" style="max-width: 280px">Возврат излишне уплаченной суммы</td>
+                  <td class="n plus">+2 340,00</td>
+                  <td>
+                    <select class="in need" aria-label="Статья для строки 232230010"><option>Выберите статью…</option><option>Реклама</option><option>Логистика</option><option>Прочие доходы</option></select>
+                    
+                  </td>
+                  <td>
+                    <span class="tag o">не разнесено</span>
+                  </td>
+                </tr>
+              
+            </tbody>
+          </table>
+        </div>
+        <div class="cb mut" style="font-size: 13px">Ручное разнесение сохраняется перепроведением загрузки.</div>
+      </section>
+    </main>
+  </div>
+</div>
+</body>
+</html>

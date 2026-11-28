@@ -1,0 +1,370 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<title>Установка цен — эскиз</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;family=JetBrains+Mono:wght@400;500&amp;display=swap" rel="stylesheet">
+<style>
+body{margin:0;background:#f5f5f5;font-family:Inter,system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;color:#1f1f1f;font-size:14px;line-height:1.55}
+a{color:#0958d9;text-decoration:none}a:hover{color:#003eb3}
+.card{background:#fff;border:1px solid #f0f0f0;border-radius:8px;min-width:0}
+.ch{padding:12px 16px;border-bottom:1px solid #f0f0f0;font-weight:600;display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:8px}
+.cb{padding:16px}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:6px;min-height:32px;padding:0 15px;border-radius:6px;border:1px solid #d9d9d9;background:#fff;color:#1f1f1f;font:inherit;font-size:14px;cursor:pointer;white-space:nowrap;box-sizing:border-box}
+.btn.p{background:#0958d9;border-color:#0958d9;color:#fff}
+.btn:disabled{background:#f5f5f5;color:#8c8c8c;cursor:not-allowed}
+.in{min-height:32px;box-sizing:border-box;padding:4px 11px;border:1px solid #d9d9d9;border-radius:6px;font:inherit;font-size:14px;background:#fff;color:#1f1f1f}
+.in.cellin{min-height:28px;padding:2px 8px;text-align:right;width:104px;font-weight:600}
+.lbl{display:block;font-size:13px;color:#595959;margin-bottom:4px}
+.tag{display:inline-block;padding:0 7px;font-size:12px;line-height:20px;border-radius:4px;border:1px solid #d9d9d9;background:#fafafa;color:#434343;white-space:nowrap;font-weight:400}
+.tag.g{background:#f6ffed;border-color:#b7eb8f;color:#237804}.tag.b{background:#e6f4ff;border-color:#91caff;color:#0958d9}
+.tag.o{background:#fff7e6;border-color:#ffd591;color:#ad4e00}.tag.r{background:#fff1f0;border-color:#ffa39e;color:#a8071a}
+table.t{width:100%;border-collapse:collapse;font-size:13px}
+.t th{background:#fafafa;text-align:left;font-weight:600;padding:8px 10px;border-bottom:1px solid #f0f0f0;white-space:nowrap}
+.t td{padding:7px 10px;border-bottom:1px solid #f0f0f0;vertical-align:middle}
+.t .n{text-align:right;font-variant-numeric:tabular-nums;white-space:nowrap}
+.down{color:#a8071a}.up{color:#237804}
+.mut{color:#595959}.mono{font-family:"JetBrains Mono",ui-monospace,Menlo,monospace;font-size:12.5px}
+.tw{overflow-x:auto}
+.fg{display:grid;grid-template-columns:repeat(auto-fill,minmax(220px,1fr));gap:14px 16px}
+</style>
+<style>
+
+</style>
+</head>
+<body>
+<div style="display: flex; flex-wrap: wrap; align-items: stretch; min-height: 100vh">
+  <div style="flex: 1 1 232px; max-width: 100%; background: #ffffff; border-right: 1px solid #f0f0f0">
+    
+
+<nav aria-label="Главное меню" style="width: 100%; height: 100%; min-height: 100%; box-sizing: border-box; background: #ffffff; font-family: Inter, system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif; color: #1f1f1f; font-size: 14px; display: flex; flex-direction: column">
+  <div style="display: flex; align-items: center; gap: 10px; padding: 16px 16px 12px">
+    <div aria-hidden="true" style="width: 28px; height: 28px; border-radius: 7px; background: #0958d9; color: #ffffff; display: flex; align-items: center; justify-content: center; font-weight: 700; font-size: 15px">k</div>
+    <div style="font-weight: 700; font-size: 16px; letter-spacing: -0.01em">kaspishop</div>
+  </div>
+  <div style="padding: 0 12px 12px">
+    <button type="button" aria-label="Сменить организацию" style="width: 100%; min-height: 44px; display: flex; align-items: center; gap: 8px; padding: 6px 10px; border: 1px solid #d9d9d9; border-radius: 8px; background: #fafafa; font: inherit; color: #1f1f1f; cursor: pointer; text-align: left">
+      <span style="display: inline-flex; align-items: center; justify-content: center; width: 28px; height: 24px; border-radius: 4px; background: #e6f4ff; color: #0958d9; font-weight: 600; font-size: 12px">IV</span>
+      <span style="flex: 1; min-width: 0; display: flex; flex-direction: column; line-height: 1.25">
+        <span style="font-weight: 500; font-size: 13px; white-space: nowrap; overflow: hidden; text-overflow: ellipsis">ИП Иванов</span>
+        <span style="font-size: 12px; color: #595959">организация</span>
+      </span>
+      <svg aria-hidden="true" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="#595959" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 10l5 5 5-5"></path></svg>
+    </button>
+  </div>
+  <div style="flex: 1; padding: 0 8px 16px; display: flex; flex-direction: column">
+    
+      <div style="padding: 14px 8px 4px; font-size: 12px; font-weight: 600; color: #595959; letter-spacing: 0.02em">Kaspi</div>
+      
+        
+        
+          <a href="doc-orders.html" style="display: flex; align-items: center; justify-content: space-between; gap: 8px; min-height: 36px; padding: 0 10px; border-radius: 6px; color: #1f1f1f; text-decoration: none">
+            <span>Заказы</span>
+            <span style="min-width: 20px; height: 20px; padding: 0 6px; box-sizing: border-box; border-radius: 10px; background: #0958d9; color: #ffffff; font-size: 12px; line-height: 20px; text-align: center">3</span>
+          </a>
+        
+        
+      
+        
+        
+        
+          <div style="display: flex; align-items: center; min-height: 36px; padding: 0 10px; color: #1f1f1f">Возвраты</div>
+        
+      
+    
+      <div style="padding: 14px 8px 4px; font-size: 12px; font-weight: 600; color: #595959; letter-spacing: 0.02em">Документы</div>
+      
+        
+        
+          <a href="doc-journal.html" style="display: flex; align-items: center; justify-content: space-between; gap: 8px; min-height: 36px; padding: 0 10px; border-radius: 6px; color: #1f1f1f; text-decoration: none">
+            <span>Журнал документов</span>
+            
+          </a>
+        
+        
+      
+        
+        
+          <a href="doc-receipt-list.html" style="display: flex; align-items: center; justify-content: space-between; gap: 8px; min-height: 36px; padding: 0 10px; border-radius: 6px; color: #1f1f1f; text-decoration: none">
+            <span>Поступления</span>
+            
+          </a>
+        
+        
+      
+        
+        
+        
+          <div style="display: flex; align-items: center; min-height: 36px; padding: 0 10px; color: #1f1f1f">Списания</div>
+        
+      
+        
+        
+        
+          <div style="display: flex; align-items: center; min-height: 36px; padding: 0 10px; color: #1f1f1f">Перемещения</div>
+        
+      
+        
+        
+        
+          <div style="display: flex; align-items: center; min-height: 36px; padding: 0 10px; color: #1f1f1f">Инвентаризация</div>
+        
+      
+        
+          <a href="doc-price-set.html" aria-current="page" style="display: flex; align-items: center; justify-content: space-between; gap: 8px; min-height: 36px; padding: 0 10px; border-radius: 6px; background: #e6f4ff; color: #0958d9; font-weight: 500; text-decoration: none">
+            <span>Установка цен</span>
+            
+          </a>
+        
+        
+        
+      
+        
+        
+          <a href="doc-cash-op-mobile.html" style="display: flex; align-items: center; justify-content: space-between; gap: 8px; min-height: 36px; padding: 0 10px; border-radius: 6px; color: #1f1f1f; text-decoration: none">
+            <span>Расходы и приходы</span>
+            
+          </a>
+        
+        
+      
+    
+      <div style="padding: 14px 8px 4px; font-size: 12px; font-weight: 600; color: #595959; letter-spacing: 0.02em">Загрузки</div>
+      
+        
+        
+          <a href="proc-catalog-import.html" style="display: flex; align-items: center; justify-content: space-between; gap: 8px; min-height: 36px; padding: 0 10px; border-radius: 6px; color: #1f1f1f; text-decoration: none">
+            <span>Импорт каталога Kaspi</span>
+            
+          </a>
+        
+        
+      
+        
+        
+          <a href="proc-sales-report.html" style="display: flex; align-items: center; justify-content: space-between; gap: 8px; min-height: 36px; padding: 0 10px; border-radius: 6px; color: #1f1f1f; text-decoration: none">
+            <span>Отчёт «Продажи»</span>
+            
+          </a>
+        
+        
+      
+        
+        
+          <a href="proc-bank-import.html" style="display: flex; align-items: center; justify-content: space-between; gap: 8px; min-height: 36px; padding: 0 10px; border-radius: 6px; color: #1f1f1f; text-decoration: none">
+            <span>Выписка Kaspi Pay</span>
+            
+          </a>
+        
+        
+      
+        
+        
+          <a href="proc-unmatched.html" style="display: flex; align-items: center; justify-content: space-between; gap: 8px; min-height: 36px; padding: 0 10px; border-radius: 6px; color: #1f1f1f; text-decoration: none">
+            <span>Несопоставленное</span>
+            <span style="min-width: 20px; height: 20px; padding: 0 6px; box-sizing: border-box; border-radius: 10px; background: #ad4e00; color: #ffffff; font-size: 12px; line-height: 20px; text-align: center">14</span>
+          </a>
+        
+        
+      
+    
+      <div style="padding: 14px 8px 4px; font-size: 12px; font-weight: 600; color: #595959; letter-spacing: 0.02em">Справочники</div>
+      
+        
+        
+          <a href="ref-catalog.html" style="display: flex; align-items: center; justify-content: space-between; gap: 8px; min-height: 36px; padding: 0 10px; border-radius: 6px; color: #1f1f1f; text-decoration: none">
+            <span>Номенклатура</span>
+            
+          </a>
+        
+        
+      
+        
+        
+          <a href="ref-organization.html" style="display: flex; align-items: center; justify-content: space-between; gap: 8px; min-height: 36px; padding: 0 10px; border-radius: 6px; color: #1f1f1f; text-decoration: none">
+            <span>Организации</span>
+            
+          </a>
+        
+        
+      
+        
+        
+        
+          <div style="display: flex; align-items: center; min-height: 36px; padding: 0 10px; color: #1f1f1f">Склады</div>
+        
+      
+        
+        
+        
+          <div style="display: flex; align-items: center; min-height: 36px; padding: 0 10px; color: #1f1f1f">Контрагенты</div>
+        
+      
+        
+        
+        
+          <div style="display: flex; align-items: center; min-height: 36px; padding: 0 10px; color: #1f1f1f">Счета</div>
+        
+      
+        
+        
+        
+          <div style="display: flex; align-items: center; min-height: 36px; padding: 0 10px; color: #1f1f1f">Статьи доходов и расходов</div>
+        
+      
+        
+        
+        
+          <div style="display: flex; align-items: center; min-height: 36px; padding: 0 10px; color: #1f1f1f">Пользователи</div>
+        
+      
+    
+      <div style="padding: 14px 8px 4px; font-size: 12px; font-weight: 600; color: #595959; letter-spacing: 0.02em">Отчёты</div>
+      
+        
+        
+        
+          <div style="display: flex; align-items: center; min-height: 36px; padding: 0 10px; color: #1f1f1f">Дашборд</div>
+        
+      
+        
+        
+        
+          <div style="display: flex; align-items: center; min-height: 36px; padding: 0 10px; color: #1f1f1f">Остатки</div>
+        
+      
+        
+        
+        
+          <div style="display: flex; align-items: center; min-height: 36px; padding: 0 10px; color: #1f1f1f">Unit-экономика</div>
+        
+      
+        
+        
+        
+          <div style="display: flex; align-items: center; min-height: 36px; padding: 0 10px; color: #1f1f1f">ОПиУ</div>
+        
+      
+    
+  </div>
+  <div style="border-top: 1px solid #f0f0f0; padding: 12px 16px; display: flex; align-items: center; gap: 10px">
+    <div aria-hidden="true" style="width: 32px; height: 32px; border-radius: 50%; background: #f0f0f0; color: #434343; display: flex; align-items: center; justify-content: center; font-weight: 600; font-size: 13px">А</div>
+    <div style="display: flex; flex-direction: column; line-height: 1.3">
+      <span style="font-size: 13px; font-weight: 500">Администратор</span>
+      <span style="font-size: 12px; color: #595959">роль: admin</span>
+    </div>
+  </div>
+</nav>
+
+  </div>
+  <div style="flex: 999 1 560px; min-width: 0; display: flex; flex-direction: column">
+    <header style="display: flex; flex-wrap: wrap; align-items: center; gap: 12px; padding: 14px 24px; background: #ffffff; border-bottom: 1px solid #f0f0f0">
+      <div style="flex: 1 1 320px; min-width: 0">
+        <div style="font-size: 13px; color: #595959"><a href="doc-journal.html">Журнал документов</a> / Установка цен</div>
+        <h1 style="margin: 0; font-size: 20px; font-weight: 600; display: flex; flex-wrap: wrap; align-items: center; gap: 10px">Установка цен <span class="mono" style="font-size: 16px">IV-УЦ-000032</span> <span class="tag">черновик</span></h1>
+      </div>
+      <button class="btn" type="button" disabled>Отменить проведение</button>
+      <button class="btn" type="button">Записать</button>
+      <button class="btn p" type="button">Провести</button>
+    </header>
+    <main style="padding: 20px 24px; display: flex; flex-direction: column; gap: 16px">
+      <div style="padding: 10px 14px; border: 1px solid #91caff; background: #e6f4ff; border-radius: 8px; font-size: 13px">Цены ведутся <b style="font-weight: 600">в системе</b>. После проведения фид пересоберётся, Kaspi применит новые цены примерно в течение часа.</div>
+      <section class="card">
+        <div class="cb fg">
+          <label><span class="lbl">Дата начала действия</span><input class="in" style="width: 100%" value="28.11.2026 15:00"></label>
+          <label><span class="lbl">Вид цены</span><input class="in" style="width: 100%" value="Продажная на Kaspi"></label>
+          <label><span class="lbl">Основание</span><input class="in" style="width: 100%" value="Цены конкурентов · прогон 28.11 03:00"></label>
+          <div><span class="lbl">Групповое изменение</span>
+            <div style="display: flex; gap: 8px"><input class="in" aria-label="Наценка от себестоимости, %" placeholder="наценка, %" style="width: 110px"><button class="btn" type="button">Применить</button></div>
+          </div>
+        </div>
+      </section>
+      <section class="card">
+        <div class="ch"><span>Позиции · 6</span><span class="mut" style="font-weight: 400; font-size: 13px">маржа — после себестоимости и удержаний Kaspi по ставке категории</span></div>
+        <div class="tw">
+          <table class="t">
+            <thead><tr><th>Вариант</th><th class="n">Себестоимость</th><th class="n">Мин. у конкурентов</th><th class="n">Моя позиция</th><th class="n">Нижняя граница</th><th class="n">Была</th><th class="n">Новая цена</th><th class="n">Изменение</th><th class="n">Маржа после</th></tr></thead>
+            <tbody>
+              
+                <tr>
+                  <td><div class="mono">SH1023-BK-27</div><div class="mut" style="font-size: 12px">Кеды детские Classic · чёрный · 27</div></td>
+                  <td class="n">9 782</td>
+                  <td class="n">18 490<div class="mut" style="font-size: 12px">KidsMarket</div></td>
+                  <td class="n">2 из 5</td>
+                  <td class="n mut">16 500</td>
+                  <td class="n mut">18 990</td>
+                  <td class="n"><input class="in cellin" aria-label="Новая цена SH1023-BK-27" value="18 590"></td>
+                  <td class="n down">−2,1 %</td>
+                  <td class="n">35,1 %</td>
+                </tr>
+              
+                <tr>
+                  <td><div class="mono">SH1031-BK-28</div><div class="mut" style="font-size: 12px">Кеды детские высокие · чёрный · 28</div></td>
+                  <td class="n">11 326</td>
+                  <td class="n">19 490<div class="mut" style="font-size: 12px">ShoeTime</div></td>
+                  <td class="n">3 из 4</td>
+                  <td class="n mut">17 800</td>
+                  <td class="n mut">19 990</td>
+                  <td class="n"><input class="in cellin" aria-label="Новая цена SH1031-BK-28" value="19 590"></td>
+                  <td class="n down">−2,0 %</td>
+                  <td class="n">29,9 %</td>
+                </tr>
+              
+                <tr>
+                  <td><div class="mono">SH1102-NV-30</div><div class="mut" style="font-size: 12px">Кеды на липучке · синий · 30</div></td>
+                  <td class="n">9 267</td>
+                  <td class="n">16 990<div class="mut" style="font-size: 12px">Baby Store</div></td>
+                  <td class="n">2 из 3</td>
+                  <td class="n mut">15 200</td>
+                  <td class="n mut">17 490</td>
+                  <td class="n"><input class="in cellin" aria-label="Новая цена SH1102-NV-30" value="16 990"></td>
+                  <td class="n down">−2,9 %</td>
+                  <td class="n">33,2 %</td>
+                </tr>
+              
+                <tr>
+                  <td><div class="mono">SH1077-BK-29</div><div class="mut" style="font-size: 12px">Кеды светящиеся · чёрный · 29</div></td>
+                  <td class="n">13 900</td>
+                  <td class="n">19 990<div class="mut" style="font-size: 12px">KidsMarket</div></td>
+                  <td class="n">4 из 4</td>
+                  <td class="n mut">19 400</td>
+                  <td class="n mut">23 990</td>
+                  <td class="n"><input class="in cellin" aria-label="Новая цена SH1077-BK-29" value="19 890"></td>
+                  <td class="n down">−17,1 %</td>
+                  <td class="n">17,8 %</td>
+                </tr>
+              
+                <tr>
+                  <td><div class="mono">SH1090-GR-31</div><div class="mut" style="font-size: 12px">Кеды текстильные · серый · 31</div></td>
+                  <td class="n">6 693</td>
+                  <td class="n">13 490<div class="mut" style="font-size: 12px">ShoeTime</div></td>
+                  <td class="n">1 из 3</td>
+                  <td class="n mut">11 000</td>
+                  <td class="n mut">12 990</td>
+                  <td class="n"><input class="in cellin" aria-label="Новая цена SH1090-GR-31" value="13 390"></td>
+                  <td class="n up">+3,1 %</td>
+                  <td class="n">37,7 %</td>
+                </tr>
+              
+                <tr>
+                  <td><div class="mono">SH1040-BK-28</div><div class="mut" style="font-size: 12px">Слипоны детские · чёрный · 28</div></td>
+                  <td class="n">8 100</td>
+                  <td class="n">14 990<div class="mut" style="font-size: 12px">Baby Store</div></td>
+                  <td class="n">2 из 2</td>
+                  <td class="n mut">15 990</td>
+                  <td class="n mut">15 990</td>
+                  <td class="n"><input class="in cellin" aria-label="Новая цена SH1040-BK-28" value="15 990"></td>
+                  <td class="n ">0 %</td>
+                  <td class="n">37,0 %</td>
+                </tr>
+              
+            </tbody>
+          </table>
+        </div>
+      </section>
+    </main>
+  </div>
+</div>
+</body>
+</html>
