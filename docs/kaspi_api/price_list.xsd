@@ -1,0 +1,120 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!--
+  Схема XML прайс-листа Kaspi (kaspi_catalog), восстановлена 28.11.2026 из PDF Kaspi Гида
+  «Структура XSD в Магазине на Kaspi.kz»:
+  https://guide.kaspi.kz/partner/ru/shop/documents/struktura-xsd
+  (PDF: https://guide.kaspi.kz/cdn/content/pay/product/documents/Magazin/struktura-xsd.pdf).
+  Текст в PDF закодирован шрифтом, восстановлен подстановкой символов; два имени атрибутов
+  deliveryOption прочитаны не полностью (priceTo??, timeTo??).
+
+  PDF устарел (XMLSpy 201x): в нём у availability нет stockCount и preOrder.
+  Они добавлены ниже как optional по актуальному образцу из Kaspi Гида — price_list_example.xml.
+  Опубликованной актуальной схемы нет: http://kaspi.kz/kaspishopping.xsd из образца отвечает 404 (28.11.2026).
+-->
+<xs:schema xmlns="kaspiShopping" xmlns:xs="http://www.w3.org/2001/XMLSchema" targetNamespace="kaspiShopping">
+  <xs:element name="model" type="xs:string">
+    <xs:annotation>
+      <xs:documentation>Model name of the product, typically a good description describing the product unambiguously</xs:documentation>
+    </xs:annotation>
+  </xs:element>
+  <xs:element name="offer">
+    <xs:annotation>
+      <xs:documentation>Attribute rownumber is only used for internal processing</xs:documentation>
+    </xs:annotation>
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element ref="model"/>
+        <xs:element ref="brand" minOccurs="0" maxOccurs="1"/>
+        <xs:element ref="availabilities" minOccurs="0"/>
+        <xs:element ref="deliveryOptions" minOccurs="0"/>
+        <xs:choice>
+          <xs:element ref="price"/>
+          <xs:element ref="cityprices"/>
+        </xs:choice>
+      </xs:sequence>
+      <xs:attribute name="sku" type="xs:string" use="required"/>
+      <xs:attribute name="rownumber" type="xs:unsignedLong" use="optional"/>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="offers">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element ref="offer" maxOccurs="unbounded"/>
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="brand" type="xs:string"/>
+  <xs:element name="company" type="xs:string"/>
+  <xs:element name="merchantid" type="xs:string"/>
+  <xs:element name="availability">
+    <xs:complexType>
+      <xs:attribute name="storeId" type="xs:string" use="required"/>
+      <xs:attribute name="available" type="xs:string" use="required"/>
+      <!-- добавлено по образцу Гида: в PDF-схеме нет -->
+      <xs:attribute name="stockCount" type="xs:unsignedLong" use="optional"/>
+      <xs:attribute name="preOrder" type="xs:unsignedLong" use="optional"/>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="deliveryOption">
+    <xs:complexType>
+      <xs:attribute name="city" type="xs:string" use="required"/>
+      <xs:attribute name="priceToDoor" type="xs:unsignedLong" use="optional"/>
+      <!-- в PDF: priceTo?? — второе имя прочитано не полностью -->
+      <xs:attribute name="timeToDoor" type="xs:unsignedLong" use="optional"/>
+      <!-- в PDF: timeTo?? — второе имя прочитано не полностью -->
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="kaspi_catalog">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element ref="company"/>
+        <xs:element ref="merchantid"/>
+        <xs:element ref="offers"/>
+      </xs:sequence>
+      <xs:attribute name="date" type="xs:string" use="required"/>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="availabilities">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element ref="availability" maxOccurs="unbounded"/>
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="deliveryOptions">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element ref="deliveryOption" maxOccurs="unbounded"/>
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="price">
+    <xs:complexType>
+      <xs:simpleContent>
+        <xs:extension base="ST_price">
+          <xs:attribute name="oldprice" type="xs:unsignedLong" use="optional"/>
+        </xs:extension>
+      </xs:simpleContent>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="cityprices">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element ref="cityprice" maxOccurs="unbounded"/>
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="cityprice">
+    <xs:complexType>
+      <xs:simpleContent>
+        <xs:extension base="ST_price">
+          <xs:attribute name="cityId" type="xs:string" use="required"/>
+          <xs:attribute name="oldprice" type="xs:unsignedLong" use="optional"/>
+        </xs:extension>
+      </xs:simpleContent>
+    </xs:complexType>
+  </xs:element>
+  <xs:simpleType name="ST_price">
+    <xs:restriction base="xs:unsignedLong"/>
+  </xs:simpleType>
+</xs:schema>

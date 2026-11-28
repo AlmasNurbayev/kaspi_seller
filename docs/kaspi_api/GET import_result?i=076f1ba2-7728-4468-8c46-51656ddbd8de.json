@@ -1,0 +1,29 @@
+{
+  "errors": 0,
+  "warnings": 0,
+  "skipped": 0,
+  "total": 7,
+  "result": {
+    "B-4706-GRY|19": {
+      "state": "FINISHED"
+    },
+    "B-4706-GRY|25": {
+      "state": "FINISHED"
+    },
+    "B-4706-GRY|24": {
+      "state": "FINISHED"
+    },
+    "B-4706-GRY|23": {
+      "state": "FINISHED"
+    },
+    "B-4706-GRY|22": {
+      "state": "FINISHED"
+    },
+    "B-4706-GRY|21": {
+      "state": "FINISHED"
+    },
+    "B-4706-GRY|20": {
+      "state": "FINISHED"
+    }
+  }
+}

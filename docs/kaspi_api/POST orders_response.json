@@ -1,0 +1,29 @@
+{
+  "data": {
+    "type": "orders",
+    "id": "ordersID",
+    "attributes": {
+      "code": "ordercode",
+      "status": "ACCEPTED_BY_MERCHANT"
+    },
+    "relationships": {
+      "user": {
+        "links": {
+          "self": "https://kaspi.kz/shop/api/v2/orders/ordersID/relationships/user",
+          "related": "https://kaspi.kz/shop/api/v2/orders/ordersID/user"
+        },
+        "data": null
+      },
+      "entries": {
+        "links": {
+          "self": "https://kaspi.kz/shop/api/v2/orders/ordersID/relationships/entries",
+          "related": "https://kaspi.kz/shop/api/v2/orders/ordersID/entries"
+        }
+      }
+    },
+    "links": {
+      "self": "https://kaspi.kz/shop/api/v2/orders/ordersID"
+    }
+  },
+  "included": []
+}

@@ -1,0 +1,16 @@
+https://kaspi.kz/shop/api/v2/orders
+POST /api/v2/orders
+HTTP/1.1
+Host: kaspi.kz/shop
+Content-Type: application/vnd.api+json
+X-Auth-Token:token
+{
+"data":
+{
+"type": "orders",
+"id": "ordersID",
+"attributes": {
+"code": "ordercode",
+"status": "ACCEPTED_BY_MERCHANT"
+}
+}
