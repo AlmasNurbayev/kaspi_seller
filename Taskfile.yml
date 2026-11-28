@@ -1,0 +1,12 @@
+# Taskfile.yml
+version: '3'
+env: { DATABASE_URL: 'pgx5://shop:shop@localhost:5432/shop?sslmode=disable' }
+tasks:
+  db: docker compose -f deploy/compose.dev.yml up -d
+  migrate: go run ./cmd/migrate up
+  api: go run ./cmd/api
+  worker: go run ./cmd/worker
+  web: npm --prefix web run dev # Vite proxy /api → :8080
+  test: go test ./... -race
+  lint: golangci-lint run
+  build: docker build -t kaspishop:{{.TAG}} .

@@ -1,0 +1,52 @@
+{
+  "data": [
+    {
+      "id": "MTE2MzgxNzIxNyMjMA",
+      "type": "orderentries",
+      "attributes": {
+        "entryNumber": 0,
+        "deliveryCost": 500.0,
+        "quantity": 1,
+        "weight": 0.0,
+        "basePrice": 10.0,
+        "totalPrice": 10.0,
+        "unitType": "PIECES",
+        "category": {
+          "code": "Master - Pens",
+          "title": "Ручки"
+        },
+        "offer": {
+          "code": "106188867_856951571",
+          "name": "Ручка шариковая WENAO 555-A 1 шт, 1 мм, цвет чернил синий"
+        },
+        "isImeiRequired": false
+      },
+      "relationships": {
+        "product": {
+          "data": {
+            "id": "MTA2MTg4ODY3",
+            "type": "masterproducts"
+          },
+          "links": {
+            "self": "https://kaspi.kz/shop/api/v2/orderentries/MTE2MzgxNzIxNyMjMA/relationships/product",
+            "related": "https://kaspi.kz/shop/api/v2/orderentries/MTE2MzgxNzIxNyMjMA/product"
+          }
+        },
+        "deliveryPointOfService": {
+          "data": {
+            "id": "ODE4ODAwMV9QUDE",
+            "type": "pointofservices"
+          },
+          "links": {
+            "self": "https://kaspi.kz/shop/api/v2/orderentries/MTE2MzgxNzIxNyMjMA/relationships/deliveryPointOfService",
+            "related": "https://kaspi.kz/shop/api/v2/orderentries/MTE2MzgxNzIxNyMjMA/deliveryPointOfService"
+          }
+        }
+      },
+      "links": {
+        "self": "https://kaspi.kz/shop/api/v2/orderentries/MTE2MzgxNzIxNyMjMA"
+      }
+    }
+  ],
+  "included": []
+}

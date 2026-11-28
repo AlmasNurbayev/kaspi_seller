@@ -1,0 +1,10 @@
+/bin/
+/web/dist/*
+!/web/dist/.gitkeep
+/web/node_modules/
+.env
+deploy/.env
+/data/                 # локальные реальные выгрузки Kaspi — только здесь
+*.xlsx
+!**/testdata/*.xlsx
+*.dump

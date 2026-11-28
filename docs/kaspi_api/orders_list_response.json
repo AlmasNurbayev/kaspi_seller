@@ -1,0 +1,1089 @@
+{
+  "data": [
+    {
+      "id": "MTE2MzgxNzIxNw",
+      "type": "orders",
+      "attributes": {
+        "code": "1163817217",
+        "creationDate": 1795600277026,
+        "totalPrice": 10.0,
+        "deliveryCostForSeller": 0,
+        "isKaspiDelivery": false,
+        "preOrder": false,
+        "approvedByBankDate": 1795600277025,
+        "signatureRequired": false,
+        "status": "CANCELLED",
+        "pickupPointId": "8188001_PP1",
+        "state": "ARCHIVE",
+        "cancellationReason": "BUYER_CANCELLATION_HIMSELF",
+        "deliveryCost": 500.0,
+        "customer": {
+          "id": "KzAoMDAwKS0wMDAtMDAtMDA",
+          "name": "Дәуренбек",
+          "cellPhone": "+0(000)-000-00-00",
+          "firstName": "Дәуренбек",
+          "lastName": "Ө"
+        },
+        "deliveryAddress": {
+          "streetName": "улица Жамбыла",
+          "streetNumber": "10",
+          "town": "Астана",
+          "district": null,
+          "building": null,
+          "apartment": "57",
+          "formattedAddress": "Астана, улица Жамбыла, 10, 57",
+          "latitude": 51.17078,
+          "longitude": 71.395368,
+          "entranceNumber": "2",
+          "floor": "7",
+          "intercomNumber": "",
+          "comment": "",
+          "isPrivateHouse": false
+        },
+        "assembled": false,
+        "deliveryMode": "DELIVERY_LOCAL",
+        "paymentMode": "PREPAID"
+      },
+      "relationships": {
+        "entries": {
+          "data": [
+            {
+              "id": "MTE2MzgxNzIxNyMjMA",
+              "type": "orderentries"
+            }
+          ],
+          "links": {
+            "self": "https://kaspi.kz/shop/api/v2/orders/MTE2MzgxNzIxNw/relationships/entries",
+            "related": "https://kaspi.kz/shop/api/v2/orders/MTE2MzgxNzIxNw/entries"
+          }
+        },
+        "user": {
+          "data": {
+            "id": "KzAoMDAwKS0wMDAtMDAtMDA",
+            "type": "customers"
+          },
+          "links": {
+            "self": "https://kaspi.kz/shop/api/v2/orders/MTE2MzgxNzIxNw/relationships/user",
+            "related": "https://kaspi.kz/shop/api/v2/orders/MTE2MzgxNzIxNw/user"
+          }
+        }
+      },
+      "links": {
+        "self": "https://kaspi.kz/shop/api/v2/orders/MTE2MzgxNzIxNw"
+      }
+    },
+    {
+      "id": "MTE2MzgyMjE4Mw",
+      "type": "orders",
+      "attributes": {
+        "code": "1163822183",
+        "creationDate": 1795600570774,
+        "totalPrice": 20.0,
+        "deliveryCostForSeller": 0,
+        "isKaspiDelivery": false,
+        "preOrder": false,
+        "approvedByBankDate": 1795600570773,
+        "signatureRequired": false,
+        "status": "COMPLETED",
+        "pickupPointId": "8188001_PP1",
+        "state": "ARCHIVE",
+        "deliveryCost": 500.0,
+        "customer": {
+          "id": "KzAoMDAwKS0wMDAtMDAtMDA",
+          "name": "Назерке",
+          "cellPhone": "+0(000)-000-00-00",
+          "firstName": "Назерке",
+          "lastName": "Р"
+        },
+        "deliveryAddress": {
+          "streetName": "проспект Кабанбай батыра",
+          "streetNumber": "5/1",
+          "town": "Астана",
+          "district": null,
+          "building": null,
+          "apartment": "Код дом:#2004#,243 кв 4под 3этаж",
+          "formattedAddress": "Астана, проспект Кабанбай батыра, 5/1, Код дом:#2004#,243 кв 4под 3этаж",
+          "latitude": 51.1456608281972,
+          "longitude": 71.41604342283662,
+          "entranceNumber": "4",
+          "floor": "3",
+          "intercomNumber": "#2004#",
+          "comment": "Код дом:#2004# Возле лифта(пр середине), железная дверь внутри 243кв, 3этаж,4 подьезд",
+          "isPrivateHouse": false
+        },
+        "assembled": false,
+        "deliveryMode": "DELIVERY_LOCAL",
+        "paymentMode": "PREPAID",
+        "completionDate": 1795600859902
+      },
+      "relationships": {
+        "entries": {
+          "data": [
+            {
+              "id": "MTE2MzgyMjE4MyMjMA",
+              "type": "orderentries"
+            }
+          ],
+          "links": {
+            "self": "https://kaspi.kz/shop/api/v2/orders/MTE2MzgyMjE4Mw/relationships/entries",
+            "related": "https://kaspi.kz/shop/api/v2/orders/MTE2MzgyMjE4Mw/entries"
+          }
+        },
+        "user": {
+          "data": {
+            "id": "KzAoMDAwKS0wMDAtMDAtMDA",
+            "type": "customers"
+          },
+          "links": {
+            "self": "https://kaspi.kz/shop/api/v2/orders/MTE2MzgyMjE4Mw/relationships/user",
+            "related": "https://kaspi.kz/shop/api/v2/orders/MTE2MzgyMjE4Mw/user"
+          }
+        }
+      },
+      "links": {
+        "self": "https://kaspi.kz/shop/api/v2/orders/MTE2MzgyMjE4Mw"
+      }
+    },
+    {
+      "id": "MTE2MzgyNjQ0Nw",
+      "type": "orders",
+      "attributes": {
+        "code": "1163826447",
+        "creationDate": 1795600789671,
+        "totalPrice": 10.0,
+        "deliveryCostForSeller": 0,
+        "isKaspiDelivery": false,
+        "preOrder": false,
+        "approvedByBankDate": 1795600789670,
+        "signatureRequired": false,
+        "status": "COMPLETED",
+        "pickupPointId": "8188001_PP1",
+        "state": "ARCHIVE",
+        "deliveryCost": 500.0,
+        "customer": {
+          "id": "KzAoMDAwKS0wMDAtMDAtMDA",
+          "name": "Мәдина",
+          "cellPhone": "+0(000)-000-00-00",
+          "firstName": "Мәдина",
+          "lastName": "А"
+        },
+        "deliveryAddress": {
+          "streetName": "улица Ахмета Байтурсынова",
+          "streetNumber": "20/2",
+          "town": "Астана",
+          "district": null,
+          "building": null,
+          "apartment": "22кв 1 подьезд",
+          "formattedAddress": "Астана, улица Ахмета Байтурсынова, 20/2, 22кв 1 подьезд",
+          "latitude": 51.116403,
+          "longitude": 71.515131,
+          "entranceNumber": null,
+          "floor": null,
+          "intercomNumber": null,
+          "comment": null,
+          "isPrivateHouse": null
+        },
+        "assembled": false,
+        "deliveryMode": "DELIVERY_LOCAL",
+        "paymentMode": "PREPAID",
+        "completionDate": 1795601036120
+      },
+      "relationships": {
+        "entries": {
+          "data": [
+            {
+              "id": "MTE2MzgyNjQ0NyMjMA",
+              "type": "orderentries"
+            }
+          ],
+          "links": {
+            "self": "https://kaspi.kz/shop/api/v2/orders/MTE2MzgyNjQ0Nw/relationships/entries",
+            "related": "https://kaspi.kz/shop/api/v2/orders/MTE2MzgyNjQ0Nw/entries"
+          }
+        },
+        "user": {
+          "data": {
+            "id": "KzAoMDAwKS0wMDAtMDAtMDA",
+            "type": "customers"
+          },
+          "links": {
+            "self": "https://kaspi.kz/shop/api/v2/orders/MTE2MzgyNjQ0Nw/relationships/user",
+            "related": "https://kaspi.kz/shop/api/v2/orders/MTE2MzgyNjQ0Nw/user"
+          }
+        }
+      },
+      "links": {
+        "self": "https://kaspi.kz/shop/api/v2/orders/MTE2MzgyNjQ0Nw"
+      }
+    },
+    {
+      "id": "MTE2MzgyNjk3Nw",
+      "type": "orders",
+      "attributes": {
+        "code": "1163826977",
+        "creationDate": 1795600910668,
+        "totalPrice": 10.0,
+        "deliveryCostForSeller": 0,
+        "isKaspiDelivery": false,
+        "preOrder": false,
+        "approvedByBankDate": 1795600910667,
+        "signatureRequired": false,
+        "status": "COMPLETED",
+        "pickupPointId": "8188001_PP1",
+        "state": "ARCHIVE",
+        "deliveryCost": 500.0,
+        "customer": {
+          "id": "KzAoMDAwKS0wMDAtMDAtMDA",
+          "name": "Эльвира",
+          "cellPhone": "+0(000)-000-00-00",
+          "firstName": "Эльвира",
+          "lastName": "А"
+        },
+        "deliveryAddress": {
+          "streetName": "улица Ахмета Байтурсынова",
+          "streetNumber": "20/2",
+          "town": "Астана",
+          "district": null,
+          "building": null,
+          "apartment": "1подъезд 22квартира 5этаж",
+          "formattedAddress": "Астана, улица Ахмета Байтурсынова, 20/2, 1подъезд 22квартира 5этаж",
+          "latitude": 51.11646707017013,
+          "longitude": 71.51575505158962,
+          "entranceNumber": null,
+          "floor": null,
+          "intercomNumber": null,
+          "comment": null,
+          "isPrivateHouse": null
+        },
+        "assembled": false,
+        "deliveryMode": "DELIVERY_LOCAL",
+        "paymentMode": "PREPAID",
+        "completionDate": 1795601101511
+      },
+      "relationships": {
+        "entries": {
+          "data": [
+            {
+              "id": "MTE2MzgyNjk3NyMjMA",
+              "type": "orderentries"
+            }
+          ],
+          "links": {
+            "self": "https://kaspi.kz/shop/api/v2/orders/MTE2MzgyNjk3Nw/relationships/entries",
+            "related": "https://kaspi.kz/shop/api/v2/orders/MTE2MzgyNjk3Nw/entries"
+          }
+        },
+        "user": {
+          "data": {
+            "id": "KzAoMDAwKS0wMDAtMDAtMDA",
+            "type": "customers"
+          },
+          "links": {
+            "self": "https://kaspi.kz/shop/api/v2/orders/MTE2MzgyNjk3Nw/relationships/user",
+            "related": "https://kaspi.kz/shop/api/v2/orders/MTE2MzgyNjk3Nw/user"
+          }
+        }
+      },
+      "links": {
+        "self": "https://kaspi.kz/shop/api/v2/orders/MTE2MzgyNjk3Nw"
+      }
+    },
+    {
+      "id": "MTE2MzgzMDE0Mw",
+      "type": "orders",
+      "attributes": {
+        "code": "1163830143",
+        "creationDate": 1795600976966,
+        "totalPrice": 10.0,
+        "deliveryCostForSeller": 0,
+        "isKaspiDelivery": false,
+        "preOrder": false,
+        "approvedByBankDate": 1795600976965,
+        "signatureRequired": false,
+        "status": "COMPLETED",
+        "pickupPointId": "8188001_PP1",
+        "state": "ARCHIVE",
+        "deliveryCost": 500.0,
+        "customer": {
+          "id": "KzAoMDAwKS0wMDAtMDAtMDA",
+          "name": "Умитжан",
+          "cellPhone": "+0(000)-000-00-00",
+          "firstName": "Умитжан",
+          "lastName": "А"
+        },
+        "deliveryAddress": {
+          "streetName": "микрорайон Комсомольский-2, улица Тумар Ханым",
+          "streetNumber": "40",
+          "town": "Астана",
+          "district": null,
+          "building": null,
+          "apartment": "4",
+          "formattedAddress": "Астана, микрорайон Комсомольский-2, улица Тумар Ханым, 40, 4",
+          "latitude": 51.145653,
+          "longitude": 71.390122,
+          "entranceNumber": null,
+          "floor": null,
+          "intercomNumber": null,
+          "comment": null,
+          "isPrivateHouse": null
+        },
+        "assembled": false,
+        "deliveryMode": "DELIVERY_LOCAL",
+        "paymentMode": "PREPAID",
+        "completionDate": 1795601270522
+      },
+      "relationships": {
+        "entries": {
+          "data": [
+            {
+              "id": "MTE2MzgzMDE0MyMjMA",
+              "type": "orderentries"
+            }
+          ],
+          "links": {
+            "self": "https://kaspi.kz/shop/api/v2/orders/MTE2MzgzMDE0Mw/relationships/entries",
+            "related": "https://kaspi.kz/shop/api/v2/orders/MTE2MzgzMDE0Mw/entries"
+          }
+        },
+        "user": {
+          "data": {
+            "id": "KzAoMDAwKS0wMDAtMDAtMDA",
+            "type": "customers"
+          },
+          "links": {
+            "self": "https://kaspi.kz/shop/api/v2/orders/MTE2MzgzMDE0Mw/relationships/user",
+            "related": "https://kaspi.kz/shop/api/v2/orders/MTE2MzgzMDE0Mw/user"
+          }
+        }
+      },
+      "links": {
+        "self": "https://kaspi.kz/shop/api/v2/orders/MTE2MzgzMDE0Mw"
+      }
+    },
+    {
+      "id": "MTE2MzgzODA3NQ",
+      "type": "orders",
+      "attributes": {
+        "code": "1163838075",
+        "creationDate": 1795601405827,
+        "totalPrice": 10.0,
+        "deliveryCostForSeller": 0,
+        "isKaspiDelivery": false,
+        "preOrder": false,
+        "approvedByBankDate": 1795601405826,
+        "signatureRequired": false,
+        "status": "COMPLETED",
+        "pickupPointId": "8188001_PP1",
+        "state": "ARCHIVE",
+        "deliveryCost": 500.0,
+        "customer": {
+          "id": "KzAoMDAwKS0wMDAtMDAtMDA",
+          "name": "Жазира",
+          "cellPhone": "+0(000)-000-00-00",
+          "firstName": "Жазира",
+          "lastName": "Т"
+        },
+        "deliveryAddress": {
+          "streetName": "улица Бейбитшилик",
+          "streetNumber": "67",
+          "town": "Астана",
+          "district": null,
+          "building": null,
+          "apartment": null,
+          "formattedAddress": "Астана, улица Бейбитшилик, 67",
+          "latitude": 51.18511,
+          "longitude": 71.415751,
+          "entranceNumber": null,
+          "floor": null,
+          "intercomNumber": null,
+          "comment": "Село Талапкер ( пригород)",
+          "isPrivateHouse": true
+        },
+        "assembled": false,
+        "deliveryMode": "DELIVERY_LOCAL",
+        "paymentMode": "PREPAID",
+        "completionDate": 1795602747009
+      },
+      "relationships": {
+        "entries": {
+          "data": [
+            {
+              "id": "MTE2MzgzODA3NSMjMA",
+              "type": "orderentries"
+            }
+          ],
+          "links": {
+            "self": "https://kaspi.kz/shop/api/v2/orders/MTE2MzgzODA3NQ/relationships/entries",
+            "related": "https://kaspi.kz/shop/api/v2/orders/MTE2MzgzODA3NQ/entries"
+          }
+        },
+        "user": {
+          "data": {
+            "id": "KzAoMDAwKS0wMDAtMDAtMDA",
+            "type": "customers"
+          },
+          "links": {
+            "self": "https://kaspi.kz/shop/api/v2/orders/MTE2MzgzODA3NQ/relationships/user",
+            "related": "https://kaspi.kz/shop/api/v2/orders/MTE2MzgzODA3NQ/user"
+          }
+        }
+      },
+      "links": {
+        "self": "https://kaspi.kz/shop/api/v2/orders/MTE2MzgzODA3NQ"
+      }
+    },
+    {
+      "id": "MTE2MzgzMzA3Mg",
+      "type": "orders",
+      "attributes": {
+        "code": "1163833072",
+        "creationDate": 1795601187832,
+        "totalPrice": 10.0,
+        "deliveryCostForSeller": 0,
+        "isKaspiDelivery": false,
+        "preOrder": false,
+        "approvedByBankDate": 1795601187831,
+        "signatureRequired": false,
+        "status": "COMPLETED",
+        "pickupPointId": "8188001_PP1",
+        "state": "ARCHIVE",
+        "deliveryCost": 500.0,
+        "customer": {
+          "id": "KzAoMDAwKS0wMDAtMDAtMDA",
+          "name": "Аяулым",
+          "cellPhone": "+0(000)-000-00-00",
+          "firstName": "Аяулым",
+          "lastName": "Қ"
+        },
+        "deliveryAddress": {
+          "streetName": "улица Шаймердена Косшыгулулы",
+          "streetNumber": "10/2",
+          "town": "Астана",
+          "district": null,
+          "building": null,
+          "apartment": "2",
+          "formattedAddress": "Астана, улица Шаймердена Косшыгулулы, 10/2, 2",
+          "latitude": 51.169639,
+          "longitude": 71.391433,
+          "entranceNumber": null,
+          "floor": null,
+          "intercomNumber": null,
+          "comment": null,
+          "isPrivateHouse": null
+        },
+        "assembled": false,
+        "deliveryMode": "DELIVERY_LOCAL",
+        "paymentMode": "PREPAID",
+        "completionDate": 1795604762504
+      },
+      "relationships": {
+        "entries": {
+          "data": [
+            {
+              "id": "MTE2MzgzMzA3MiMjMA",
+              "type": "orderentries"
+            }
+          ],
+          "links": {
+            "self": "https://kaspi.kz/shop/api/v2/orders/MTE2MzgzMzA3Mg/relationships/entries",
+            "related": "https://kaspi.kz/shop/api/v2/orders/MTE2MzgzMzA3Mg/entries"
+          }
+        },
+        "user": {
+          "data": {
+            "id": "KzAoMDAwKS0wMDAtMDAtMDA",
+            "type": "customers"
+          },
+          "links": {
+            "self": "https://kaspi.kz/shop/api/v2/orders/MTE2MzgzMzA3Mg/relationships/user",
+            "related": "https://kaspi.kz/shop/api/v2/orders/MTE2MzgzMzA3Mg/user"
+          }
+        }
+      },
+      "links": {
+        "self": "https://kaspi.kz/shop/api/v2/orders/MTE2MzgzMzA3Mg"
+      }
+    },
+    {
+      "id": "MTE2Mzg2NTYwMA",
+      "type": "orders",
+      "attributes": {
+        "code": "1163865600",
+        "creationDate": 1795602852979,
+        "totalPrice": 30.0,
+        "deliveryCostForSeller": 0,
+        "isKaspiDelivery": false,
+        "preOrder": false,
+        "approvedByBankDate": 1795602852979,
+        "signatureRequired": false,
+        "status": "COMPLETED",
+        "pickupPointId": "8188001_PP1",
+        "state": "ARCHIVE",
+        "deliveryCost": 500.0,
+        "customer": {
+          "id": "KzAoMDAwKS0wMDAtMDAtMDA",
+          "name": "Данияр",
+          "cellPhone": "+0(000)-000-00-00",
+          "firstName": "Данияр",
+          "lastName": "Қ"
+        },
+        "deliveryAddress": {
+          "streetName": "улица С 303",
+          "streetNumber": "2/1",
+          "town": "Астана",
+          "district": null,
+          "building": null,
+          "apartment": "11",
+          "formattedAddress": "Астана, улица С 303, 2/1, 11",
+          "latitude": 51.17689,
+          "longitude": 71.383052,
+          "entranceNumber": null,
+          "floor": null,
+          "intercomNumber": null,
+          "comment": null,
+          "isPrivateHouse": null
+        },
+        "assembled": false,
+        "deliveryMode": "DELIVERY_LOCAL",
+        "paymentMode": "PREPAID",
+        "completionDate": 1795605598425
+      },
+      "relationships": {
+        "entries": {
+          "data": [
+            {
+              "id": "MTE2Mzg2NTYwMCMjMA",
+              "type": "orderentries"
+            }
+          ],
+          "links": {
+            "self": "https://kaspi.kz/shop/api/v2/orders/MTE2Mzg2NTYwMA/relationships/entries",
+            "related": "https://kaspi.kz/shop/api/v2/orders/MTE2Mzg2NTYwMA/entries"
+          }
+        },
+        "user": {
+          "data": {
+            "id": "KzAoMDAwKS0wMDAtMDAtMDA",
+            "type": "customers"
+          },
+          "links": {
+            "self": "https://kaspi.kz/shop/api/v2/orders/MTE2Mzg2NTYwMA/relationships/user",
+            "related": "https://kaspi.kz/shop/api/v2/orders/MTE2Mzg2NTYwMA/user"
+          }
+        }
+      },
+      "links": {
+        "self": "https://kaspi.kz/shop/api/v2/orders/MTE2Mzg2NTYwMA"
+      }
+    },
+    {
+      "id": "MTE2MzkwOTYxNQ",
+      "type": "orders",
+      "attributes": {
+        "code": "1163909615",
+        "creationDate": 1795605330160,
+        "totalPrice": 10.0,
+        "deliveryCostForSeller": 0,
+        "isKaspiDelivery": false,
+        "preOrder": false,
+        "approvedByBankDate": 1795605330159,
+        "signatureRequired": false,
+        "status": "COMPLETED",
+        "pickupPointId": "8188001_PP1",
+        "state": "ARCHIVE",
+        "deliveryCost": 500.0,
+        "customer": {
+          "id": "KzAoMDAwKS0wMDAtMDAtMDA",
+          "name": "Альтаир",
+          "cellPhone": "+0(000)-000-00-00",
+          "firstName": "Альтаир",
+          "lastName": "А"
+        },
+        "deliveryAddress": {
+          "streetName": "улица Динмухамеда Кунаева",
+          "streetNumber": "35",
+          "town": "Астана",
+          "district": null,
+          "building": null,
+          "apartment": "82 квартира, 3 подьезд",
+          "formattedAddress": "Астана, улица Динмухамеда Кунаева, 35, 82 квартира, 3 подьезд",
+          "latitude": 51.130067,
+          "longitude": 71.437274,
+          "entranceNumber": null,
+          "floor": null,
+          "intercomNumber": null,
+          "comment": null,
+          "isPrivateHouse": null
+        },
+        "assembled": false,
+        "deliveryMode": "DELIVERY_LOCAL",
+        "paymentMode": "PREPAID",
+        "completionDate": 1795609550223
+      },
+      "relationships": {
+        "entries": {
+          "data": [
+            {
+              "id": "MTE2MzkwOTYxNSMjMA",
+              "type": "orderentries"
+            }
+          ],
+          "links": {
+            "self": "https://kaspi.kz/shop/api/v2/orders/MTE2MzkwOTYxNQ/relationships/entries",
+            "related": "https://kaspi.kz/shop/api/v2/orders/MTE2MzkwOTYxNQ/entries"
+          }
+        },
+        "user": {
+          "data": {
+            "id": "KzAoMDAwKS0wMDAtMDAtMDA",
+            "type": "customers"
+          },
+          "links": {
+            "self": "https://kaspi.kz/shop/api/v2/orders/MTE2MzkwOTYxNQ/relationships/user",
+            "related": "https://kaspi.kz/shop/api/v2/orders/MTE2MzkwOTYxNQ/user"
+          }
+        }
+      },
+      "links": {
+        "self": "https://kaspi.kz/shop/api/v2/orders/MTE2MzkwOTYxNQ"
+      }
+    },
+    {
+      "id": "MTE2MzkwNjcwMA",
+      "type": "orders",
+      "attributes": {
+        "code": "1163906700",
+        "creationDate": 1795605198146,
+        "totalPrice": 10.0,
+        "deliveryCostForSeller": 0,
+        "isKaspiDelivery": false,
+        "preOrder": false,
+        "approvedByBankDate": 1795605198145,
+        "signatureRequired": false,
+        "status": "COMPLETED",
+        "pickupPointId": "8188001_PP1",
+        "state": "ARCHIVE",
+        "deliveryCost": 500.0,
+        "customer": {
+          "id": "KzAoMDAwKS0wMDAtMDAtMDA",
+          "name": "Дана",
+          "cellPhone": "+0(000)-000-00-00",
+          "firstName": "Дана",
+          "lastName": "Р"
+        },
+        "deliveryAddress": {
+          "streetName": "проспект Кабанбай батыра",
+          "streetNumber": "5/1",
+          "town": "Астана",
+          "district": null,
+          "building": null,
+          "apartment": "4 подъезд,3 этаж,243 квартира",
+          "formattedAddress": "Астана, проспект Кабанбай батыра, 5/1, 4 подъезд,3 этаж,243 квартира",
+          "latitude": 51.14568074363998,
+          "longitude": 71.41603686067523,
+          "entranceNumber": null,
+          "floor": null,
+          "intercomNumber": null,
+          "comment": null,
+          "isPrivateHouse": null
+        },
+        "assembled": false,
+        "deliveryMode": "DELIVERY_LOCAL",
+        "paymentMode": "PREPAID",
+        "completionDate": 1795611328858
+      },
+      "relationships": {
+        "entries": {
+          "data": [
+            {
+              "id": "MTE2MzkwNjcwMCMjMA",
+              "type": "orderentries"
+            }
+          ],
+          "links": {
+            "self": "https://kaspi.kz/shop/api/v2/orders/MTE2MzkwNjcwMA/relationships/entries",
+            "related": "https://kaspi.kz/shop/api/v2/orders/MTE2MzkwNjcwMA/entries"
+          }
+        },
+        "user": {
+          "data": {
+            "id": "KzAoMDAwKS0wMDAtMDAtMDA",
+            "type": "customers"
+          },
+          "links": {
+            "self": "https://kaspi.kz/shop/api/v2/orders/MTE2MzkwNjcwMA/relationships/user",
+            "related": "https://kaspi.kz/shop/api/v2/orders/MTE2MzkwNjcwMA/user"
+          }
+        }
+      },
+      "links": {
+        "self": "https://kaspi.kz/shop/api/v2/orders/MTE2MzkwNjcwMA"
+      }
+    },
+    {
+      "id": "MTE2MzgzNjQ1OQ",
+      "type": "orders",
+      "attributes": {
+        "code": "1163836459",
+        "creationDate": 1795601310930,
+        "totalPrice": 10.0,
+        "deliveryCostForSeller": 0,
+        "isKaspiDelivery": false,
+        "preOrder": false,
+        "approvedByBankDate": 1795601310929,
+        "signatureRequired": false,
+        "status": "COMPLETED",
+        "pickupPointId": "8188001_PP1",
+        "state": "ARCHIVE",
+        "deliveryCost": 500.0,
+        "customer": {
+          "id": "KzAoMDAwKS0wMDAtMDAtMDA",
+          "name": "Акерке",
+          "cellPhone": "+0(000)-000-00-00",
+          "firstName": "Акерке",
+          "lastName": "У"
+        },
+        "deliveryAddress": {
+          "streetName": "улица Ахмета Байтурсынова",
+          "streetNumber": "38",
+          "town": "Астана",
+          "district": null,
+          "building": null,
+          "apartment": "6 этаж",
+          "formattedAddress": "Астана, улица Ахмета Байтурсынова, 38, 6 этаж",
+          "latitude": 51.112761,
+          "longitude": 71.541245,
+          "entranceNumber": "8",
+          "floor": "6",
+          "intercomNumber": "",
+          "comment": "",
+          "isPrivateHouse": false
+        },
+        "assembled": false,
+        "deliveryMode": "DELIVERY_LOCAL",
+        "paymentMode": "PREPAID",
+        "completionDate": 1795614678868
+      },
+      "relationships": {
+        "entries": {
+          "data": [
+            {
+              "id": "MTE2MzgzNjQ1OSMjMA",
+              "type": "orderentries"
+            }
+          ],
+          "links": {
+            "self": "https://kaspi.kz/shop/api/v2/orders/MTE2MzgzNjQ1OQ/relationships/entries",
+            "related": "https://kaspi.kz/shop/api/v2/orders/MTE2MzgzNjQ1OQ/entries"
+          }
+        },
+        "user": {
+          "data": {
+            "id": "KzAoMDAwKS0wMDAtMDAtMDA",
+            "type": "customers"
+          },
+          "links": {
+            "self": "https://kaspi.kz/shop/api/v2/orders/MTE2MzgzNjQ1OQ/relationships/user",
+            "related": "https://kaspi.kz/shop/api/v2/orders/MTE2MzgzNjQ1OQ/user"
+          }
+        }
+      },
+      "links": {
+        "self": "https://kaspi.kz/shop/api/v2/orders/MTE2MzgzNjQ1OQ"
+      }
+    },
+    {
+      "id": "MTE2Mzg2NDA1MA",
+      "type": "orders",
+      "attributes": {
+        "code": "1163864050",
+        "creationDate": 1795602811604,
+        "totalPrice": 10.0,
+        "deliveryCostForSeller": 0,
+        "isKaspiDelivery": false,
+        "preOrder": false,
+        "approvedByBankDate": 1795602811602,
+        "signatureRequired": false,
+        "status": "COMPLETED",
+        "pickupPointId": "8188001_PP1",
+        "state": "ARCHIVE",
+        "deliveryCost": 500.0,
+        "customer": {
+          "id": "KzAoMDAwKS0wMDAtMDAtMDA",
+          "name": "Мерей",
+          "cellPhone": "+0(000)-000-00-00",
+          "firstName": "Мерей",
+          "lastName": "И"
+        },
+        "deliveryAddress": {
+          "streetName": "улица Толе Би",
+          "streetNumber": "44/1",
+          "town": "Астана",
+          "district": null,
+          "building": null,
+          "apartment": "3 подъезд 67 квартира",
+          "formattedAddress": "Астана, улица Толе Би, 44/1, 3 подъезд 67 квартира",
+          "latitude": 51.121898,
+          "longitude": 71.394146,
+          "entranceNumber": null,
+          "floor": null,
+          "intercomNumber": null,
+          "comment": null,
+          "isPrivateHouse": null
+        },
+        "assembled": false,
+        "deliveryMode": "DELIVERY_LOCAL",
+        "paymentMode": "PREPAID",
+        "completionDate": 1795616205490
+      },
+      "relationships": {
+        "entries": {
+          "data": [
+            {
+              "id": "MTE2Mzg2NDA1MCMjMA",
+              "type": "orderentries"
+            }
+          ],
+          "links": {
+            "self": "https://kaspi.kz/shop/api/v2/orders/MTE2Mzg2NDA1MA/relationships/entries",
+            "related": "https://kaspi.kz/shop/api/v2/orders/MTE2Mzg2NDA1MA/entries"
+          }
+        },
+        "user": {
+          "data": {
+            "id": "KzAoMDAwKS0wMDAtMDAtMDA",
+            "type": "customers"
+          },
+          "links": {
+            "self": "https://kaspi.kz/shop/api/v2/orders/MTE2Mzg2NDA1MA/relationships/user",
+            "related": "https://kaspi.kz/shop/api/v2/orders/MTE2Mzg2NDA1MA/user"
+          }
+        }
+      },
+      "links": {
+        "self": "https://kaspi.kz/shop/api/v2/orders/MTE2Mzg2NDA1MA"
+      }
+    },
+    {
+      "id": "MTE2MzgzNTA1OA",
+      "type": "orders",
+      "attributes": {
+        "code": "1163835058",
+        "creationDate": 1795601247355,
+        "totalPrice": 10.0,
+        "deliveryCostForSeller": 0,
+        "isKaspiDelivery": false,
+        "preOrder": false,
+        "approvedByBankDate": 1795601247354,
+        "signatureRequired": false,
+        "status": "COMPLETED",
+        "pickupPointId": "8188001_PP1",
+        "state": "ARCHIVE",
+        "deliveryCost": 500.0,
+        "customer": {
+          "id": "KzAoMDAwKS0wMDAtMDAtMDA",
+          "name": "Ақбота",
+          "cellPhone": "+0(000)-000-00-00",
+          "firstName": "Ақбота",
+          "lastName": "А"
+        },
+        "deliveryAddress": {
+          "streetName": "жилой комплекс Камал",
+          "streetNumber": "1",
+          "town": "Астана",
+          "district": null,
+          "building": null,
+          "apartment": "211",
+          "formattedAddress": "Астана, жилой комплекс Камал, 1, 211",
+          "latitude": 51.09412,
+          "longitude": 71.44049,
+          "entranceNumber": null,
+          "floor": null,
+          "intercomNumber": null,
+          "comment": null,
+          "isPrivateHouse": null
+        },
+        "assembled": false,
+        "deliveryMode": "DELIVERY_LOCAL",
+        "paymentMode": "PREPAID",
+        "completionDate": 1795616301978
+      },
+      "relationships": {
+        "entries": {
+          "data": [
+            {
+              "id": "MTE2MzgzNTA1OCMjMA",
+              "type": "orderentries"
+            }
+          ],
+          "links": {
+            "self": "https://kaspi.kz/shop/api/v2/orders/MTE2MzgzNTA1OA/relationships/entries",
+            "related": "https://kaspi.kz/shop/api/v2/orders/MTE2MzgzNTA1OA/entries"
+          }
+        },
+        "user": {
+          "data": {
+            "id": "KzAoMDAwKS0wMDAtMDAtMDA",
+            "type": "customers"
+          },
+          "links": {
+            "self": "https://kaspi.kz/shop/api/v2/orders/MTE2MzgzNTA1OA/relationships/user",
+            "related": "https://kaspi.kz/shop/api/v2/orders/MTE2MzgzNTA1OA/user"
+          }
+        }
+      },
+      "links": {
+        "self": "https://kaspi.kz/shop/api/v2/orders/MTE2MzgzNTA1OA"
+      }
+    },
+    {
+      "id": "MTE2Mzg2NjU3Ng",
+      "type": "orders",
+      "attributes": {
+        "code": "1163866576",
+        "creationDate": 1795602923926,
+        "totalPrice": 10.0,
+        "deliveryCostForSeller": 0,
+        "isKaspiDelivery": false,
+        "preOrder": false,
+        "approvedByBankDate": 1795602923925,
+        "signatureRequired": false,
+        "status": "COMPLETED",
+        "pickupPointId": "8188001_PP1",
+        "state": "ARCHIVE",
+        "deliveryCost": 500.0,
+        "customer": {
+          "id": "KzAoMDAwKS0wMDAtMDAtMDA",
+          "name": "Зере",
+          "cellPhone": "+0(000)-000-00-00",
+          "firstName": "Зере",
+          "lastName": "М"
+        },
+        "deliveryAddress": {
+          "streetName": "улица Сагадата Нурмагамбетова",
+          "streetNumber": "23/1",
+          "town": "Астана",
+          "district": null,
+          "building": null,
+          "apartment": "3 подъезд/94 квартира",
+          "formattedAddress": "Астана, улица Сагадата Нурмагамбетова, 23/1, 3 подъезд/94 квартира",
+          "latitude": 51.118483,
+          "longitude": 71.481444,
+          "entranceNumber": null,
+          "floor": null,
+          "intercomNumber": null,
+          "comment": null,
+          "isPrivateHouse": null
+        },
+        "assembled": false,
+        "deliveryMode": "DELIVERY_LOCAL",
+        "paymentMode": "PREPAID",
+        "completionDate": 1795622758283
+      },
+      "relationships": {
+        "entries": {
+          "data": [
+            {
+              "id": "MTE2Mzg2NjU3NiMjMA",
+              "type": "orderentries"
+            }
+          ],
+          "links": {
+            "self": "https://kaspi.kz/shop/api/v2/orders/MTE2Mzg2NjU3Ng/relationships/entries",
+            "related": "https://kaspi.kz/shop/api/v2/orders/MTE2Mzg2NjU3Ng/entries"
+          }
+        },
+        "user": {
+          "data": {
+            "id": "KzAoMDAwKS0wMDAtMDAtMDA",
+            "type": "customers"
+          },
+          "links": {
+            "self": "https://kaspi.kz/shop/api/v2/orders/MTE2Mzg2NjU3Ng/relationships/user",
+            "related": "https://kaspi.kz/shop/api/v2/orders/MTE2Mzg2NjU3Ng/user"
+          }
+        }
+      },
+      "links": {
+        "self": "https://kaspi.kz/shop/api/v2/orders/MTE2Mzg2NjU3Ng"
+      }
+    },
+    {
+      "id": "MTE2NDExODA2NQ",
+      "type": "orders",
+      "attributes": {
+        "code": "1164118065",
+        "creationDate": 1795617576823,
+        "totalPrice": 40.0,
+        "deliveryCostForSeller": 0,
+        "isKaspiDelivery": false,
+        "preOrder": false,
+        "approvedByBankDate": 1795617576822,
+        "signatureRequired": false,
+        "status": "COMPLETED",
+        "pickupPointId": "8188001_PP1",
+        "state": "ARCHIVE",
+        "deliveryCost": 500.0,
+        "customer": {
+          "id": "KzAoMDAwKS0wMDAtMDAtMDA",
+          "name": "Мади",
+          "cellPhone": "+0(000)-000-00-00",
+          "firstName": "Мади",
+          "lastName": "А"
+        },
+        "deliveryAddress": {
+          "streetName": "микрорайон Комсомольский-2, улица Тумар Ханым",
+          "streetNumber": "40",
+          "town": "Астана",
+          "district": null,
+          "building": null,
+          "apartment": "4",
+          "formattedAddress": "Астана, микрорайон Комсомольский-2, улица Тумар Ханым, 40, 4",
+          "latitude": 51.145653,
+          "longitude": 71.390122,
+          "entranceNumber": "1",
+          "floor": "2",
+          "intercomNumber": "",
+          "comment": "",
+          "isPrivateHouse": false
+        },
+        "assembled": false,
+        "deliveryMode": "DELIVERY_LOCAL",
+        "paymentMode": "PREPAID",
+        "completionDate": 1795624999434
+      },
+      "relationships": {
+        "entries": {
+          "data": [
+            {
+              "id": "MTE2NDExODA2NSMjMA",
+              "type": "orderentries"
+            }
+          ],
+          "links": {
+            "self": "https://kaspi.kz/shop/api/v2/orders/MTE2NDExODA2NQ/relationships/entries",
+            "related": "https://kaspi.kz/shop/api/v2/orders/MTE2NDExODA2NQ/entries"
+          }
+        },
+        "user": {
+          "data": {
+            "id": "KzAoMDAwKS0wMDAtMDAtMDA",
+            "type": "customers"
+          },
+          "links": {
+            "self": "https://kaspi.kz/shop/api/v2/orders/MTE2NDExODA2NQ/relationships/user",
+            "related": "https://kaspi.kz/shop/api/v2/orders/MTE2NDExODA2NQ/user"
+          }
+        }
+      },
+      "links": {
+        "self": "https://kaspi.kz/shop/api/v2/orders/MTE2NDExODA2NQ"
+      }
+    }
+  ],
+  "included": [],
+  "meta": {
+    "pageCount": 1,
+    "totalCount": 15
+  }
+}
